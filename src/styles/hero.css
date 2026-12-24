@@ -84,7 +84,7 @@ html[data-side="print"] .reflection { color: #0b2f50; opacity: 0.22; }
 html[data-side="print"] .hero__sea { color: #0b1a2b; }
 html[data-side="print"] .hero__def { color: #0b2f50; }
 html[data-side="print"] .hero__def .mono { color: #fff; }
-html[data-side="print"] .hero__sea .btn--ghost { color: #0b1a2b; border-color: rgb(11 26 43 / 0.4); }
+html[data-side="print"] .hero__sea .btn--line { color: #0b1a2b; border-color: rgb(11 26 43 / 0.4); }
 
 @media (max-width: 640px) {
   .land__tag { display: none; }

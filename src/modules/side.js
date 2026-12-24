@@ -11,7 +11,7 @@ export const sideOf = (id) => (PRINT_IDS.has(id) ? "print" : "wear");
 export function initSides() {
   const html = document.documentElement;
   const panels = { wear: document.getElementById("side-wear"), print: document.getElementById("side-print") };
-  const tabs = [...document.querySelectorAll(".switch__tab")];
+  const tabs = [...document.querySelectorAll(".switch [role=\"tab\"]")];
   const coin = document.querySelector(".coin");
   const meta = document.querySelector('meta[name="theme-color"]');
   const hero = document.getElementById("top");

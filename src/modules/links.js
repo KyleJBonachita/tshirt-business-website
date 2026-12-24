@@ -11,8 +11,8 @@ const STORES = [
 export function initLinks() {
   document.getElementById("store-links").innerHTML = STORES.map((s) => {
     const url = CONFIG[s.from][s.key];
-    const inner = `<span class="store__dot" style="--b:${s.color}">${s.badge}</span><span><b>${s.name}</b><small>${url ? s.note : "Opening soon"}</small></span>`;
-    return url ? `<a class="store" href="${url}" target="_blank" rel="noopener">${inner}</a>` : `<div class="store is-soon">${inner}</div>`;
+    const inner = `<span class="store__badge" style="--b:${s.color}">${s.badge}</span><span><b>${s.name}</b><small>${url ? s.note : "Opening soon"}</small></span>`;
+    return url ? `<a class="card store" href="${url}" target="_blank" rel="noopener">${inner}</a>` : `<div class="card store is-soon">${inner}</div>`;
   }).join("");
 
   const follow = document.getElementById("foot-follow");
@@ -21,6 +21,6 @@ export function initLinks() {
 
   const ctas = [];
   if (CONFIG.messenger) ctas.push(`<a class="btn btn--accent" href="${CONFIG.messenger}" target="_blank" rel="noopener">Message us on Messenger</a>`);
-  if (CONFIG.email) ctas.push(`<a class="btn ${ctas.length ? "btn--ghost" : "btn--accent"}" href="mailto:${CONFIG.email}?subject=${encodeURIComponent("BAID Print order")}">Email ${CONFIG.email}</a>`);
+  if (CONFIG.email) ctas.push(`<a class="btn ${ctas.length ? "btn--line" : "btn--accent"}" href="mailto:${CONFIG.email}?subject=${encodeURIComponent("BAID Print order")}">Email ${CONFIG.email}</a>`);
   document.getElementById("order-ctas").innerHTML = ctas.join("");
 }

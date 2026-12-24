@@ -7,11 +7,11 @@ const range = (t) => (t.max === Infinity ? `${t.min}+` : `${t.min}–${t.max}`);
 
 export function initPricing() {
   const tiers = document.getElementById("tiers");
-  tiers.innerHTML = `<caption>Price per shirt</caption>
+  tiers.innerHTML = `<caption class="label">Price per shirt</caption>
     <thead><tr><th scope="col">Quantity</th><th scope="col">Per shirt</th></tr></thead>
     <tbody>${TIERS.map((t) => `<tr data-min="${t.min}"><td>${range(t)} pcs</td><td><b>${peso(t.price)}</b></td></tr>`).join("")}</tbody>`;
-  document.getElementById("addons").innerHTML = `<caption>Add-ons</caption>
-    <tbody>${ADDONS.map((a) => `<tr><td>${a.label}</td><td>+${peso(a.price)}${a.unit === "print" ? " per print" : ""}</td></tr>`).join("")}<tr><td>Rush order (${TURNAROUND.rush})</td><td>+20%</td></tr></tbody>`;
+  document.getElementById("addons").innerHTML = `<caption class="label">Add-ons</caption>
+    <tbody>${ADDONS.map((a) => `<tr><td>${a.label}</td><td class="addon">+${peso(a.price)}${a.unit === "print" ? " per print" : ""}</td></tr>`).join("")}<tr><td>Rush order (${TURNAROUND.rush})</td><td class="addon">+20%</td></tr></tbody>`;
 
   const form = document.getElementById("calc");
   const out = document.getElementById("calc-out");
@@ -33,7 +33,7 @@ export function initPricing() {
   update();
 
   // "Send this to us" copies the quote so it can be pasted into Messenger.
-  form.querySelector(".btn--accent").addEventListener("click", async () => {
+  document.getElementById("calc-send").addEventListener("click", async () => {
     const { e, opts } = last;
     const extras = ADDONS.filter((a) => opts[a.id]).map((a) => a.label);
     const text = `Hi BAID Print! Quote request: ${e.qty} shirts${extras.length ? ` (${extras.join(", ")})` : ""}${opts.rush ? ", rush" : ""}. Estimate ${peso(e.total)} (${peso(e.perPiece)} each).`;

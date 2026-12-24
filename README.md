@@ -20,10 +20,11 @@ The hero is a coin above the sea between Negros Oriental and Siquijor. One face 
 
 **Wear: the brand**
 
+- **Drop 01**, organised by version codes (CORE T-V1, LIKHA T-V1, SURI T-V1, LUTAS T-V1). Every design has its own title, story, colourways, front and back views, and one clear buy or reserve action.
 - **Three lines**, each named in Tagalog with its Bisaya twin on the tag: LIKHA (to create · *himo*) for builders, SURI (to examine · *susi*) for security, data and QA people, and LUTAS (to solve · *sulbad*) for backend engineers and late-night debuggers.
-- **Drop 01**, organised by version codes (CORE T-V1, LIKHA T-V1, SURI T-V1, LUTAS T-V1). Every design has its own title, story, colourways and front and back views.
+- **How to read a BAID piece**: version codes, theme titles, the dictionary-style neck print and the master mark on the woven hem tag.
 - **Pareho ra**, a Bisaya / Tagalog / English dictionary of the brand words: *baid* = *hasa*, *himo* = *likha*, *susi* = *suri*, *sulbad* = *lutas*.
-- **Release details**: the master mark, a dictionary-style neck print, version codes and a woven hem tag, plus a git-style release log for upcoming capsules and links to the official stores.
+- **A git-style release log** for upcoming capsules, and links to the official stores.
 
 **Print: custom orders**
 
@@ -36,16 +37,19 @@ The hero is a coin above the sea between Negros Oriental and Siquijor. One face 
 
 | | |
 | --- | --- |
-| ![The Print side by day: a sun coin above PA-PRINT TA on a bright sea](docs/print-hero.jpg) | ![Three hang-tag cards for the LIKHA, SURI and LUTAS lines](docs/lines.jpg) |
-| ![Drop 01 product cards with mockups of the CORE and LIKHA tees](docs/drop.jpg) | ![Pareho ra: Bisaya and Tagalog words side by side](docs/pareho.jpg) |
-| ![Neck print close-up and the details that tag every release](docs/details.jpg) | ![Price list and quick-quote calculator](docs/prices.jpg) |
-| ![Shirt preview tool with a Bisaya phrase on a black tee](docs/preview-tool.jpg) | ![Ordering explained as a Messenger-style chat](docs/order.jpg) |
+| ![The Print side by day: a sun coin above PA-PRINT TA on a bright sea](docs/print-hero.jpg) | ![Drop 01 product cards with mockups of the CORE and LIKHA tees](docs/drop.jpg) |
+| ![Three hang-tag cards for the LIKHA, SURI and LUTAS lines](docs/lines.jpg) | ![How to read a BAID piece: version code, theme title, neck print and master mark](docs/read-the-tag.jpg) |
+| ![Pareho ra: Bisaya and Tagalog words side by side](docs/pareho.jpg) | ![Release log with Drop 01 and the upcoming SALAG and HULMA capsules](docs/release-log.jpg) |
+| ![Price list and quick-quote calculator](docs/prices.jpg) | ![Ordering explained as a Messenger-style chat](docs/order.jpg) |
+
+![Shirt preview tool with a Bisaya phrase on a black tee](docs/preview-tool.jpg)
 
 ![Mobile views: the Wear hero, a Drop 01 product card and the Print hero](docs/mobile.jpg)
 
 ## Design and build notes
 
 - **Product photos without a photo shoot.** The tees are vector drawings with folds, stitching, washes and printed neck labels, rendered once to small WebP images. The browser loads pictures instead of drawing shirts live.
+- **One design system for both sides.** Every section uses the same header, cards, controls, spacing and type scale; only the colours change between night and day, so the two sides feel like one brand.
 - **Light by design.** No animation or smooth-scroll libraries: CSS transitions, a 3D CSS coin flip and one IntersectionObserver for reveals. The production build ships about 9 KB of gzipped JavaScript and 9 KB of gzipped CSS, and in Chromium testing there were no long tasks while loading or scrolling.
 - **Accessible.** Semantic sections, keyboard support for the side switch, filters, colour pickers and the preview canvas, visible focus states, and a reduced-motion mode.
 

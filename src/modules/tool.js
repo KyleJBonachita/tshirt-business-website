@@ -96,7 +96,7 @@ export function initTool() {
 
   /* ---------- controls ---------- */
   const radios = (host, list, current, onPick) => {
-    host.innerHTML = list.map(([value, label, color]) => `<button type="button" role="radio" aria-checked="${value === current}" tabindex="${value === current ? 0 : -1}" data-value="${value}" style="--s:${color}" aria-label="${label}" title="${label}"></button>`).join("");
+    host.innerHTML = list.map(([value, label, color]) => `<button class="swatch" type="button" role="radio" aria-checked="${value === current}" tabindex="${value === current ? 0 : -1}" data-value="${value}" style="--s:${color}" aria-label="${label}" title="${label}"></button>`).join("");
     host.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (!b) return;

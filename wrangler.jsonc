@@ -1,5 +1,5 @@
 {
-  "name": "tinta-tela",
+  "name": "baid",
   "compatibility_date": "2026-12-01",
   "build": { "command": "npm run build" },
   "assets": { "directory": "./dist" }

@@ -1,10 +1,18 @@
-// Business details shown on the site and used in the order email.
-// These are placeholders: replace them with the real studio's details before launch.
+// Brand details and links. Empty links show as "soon" instead of a dead button.
+// Switch "tm" to "®" only once the IPOPHL registration is granted.
 export const CONFIG = {
-  brand: "Tinta & Tela",
-  email: "hello@tintaattela.ph",
-  phone: "+63 900 000 0000",
-  phoneHref: "tel:+639000000000",
-  studio: "Sampaloc, Manila",
-  hours: "Mon–Sat, 9:00–18:00",
+  brand: "BAID",
+  tm: "™",
+  base: "Siquijor × Negros Oriental",
+  shop: {
+    shopee: "",
+    tiktok: "",
+  },
+  social: {
+    facebook: "",
+    instagram: "",
+    tiktok: "",
+  },
+  messenger: "",
+  email: "hello@baid.ph",
 };

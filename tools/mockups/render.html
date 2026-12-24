@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>BAID mockup renderer</title>
+    <style>
+      body { margin: 0; background: transparent; }
+      #stage { width: 800px; height: 800px; }
+      #crop { width: 800px; height: 480px; }
+      #stage svg, #crop svg { width: 100%; height: 100%; display: block; overflow: visible; }
+      .shirt__drop { fill: rgba(0, 0, 0, 0.42); }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="crop"></div>
+    <script type="module" src="./render-page.js"></script>
+  </body>
+</html>

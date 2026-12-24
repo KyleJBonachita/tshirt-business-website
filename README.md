@@ -1,54 +1,58 @@
-# Tinta & Tela: a Metro Manila T-shirt print studio website
+# BAID: streetwear and custom prints from Siquijor × Negros Oriental
 
-![Tinta & Tela hero: a black heavyweight tee with a Maynila sunset print, set in a textured paper collage](docs/preview.jpg)
+![BAID homepage at night: a moon-like coin with the BAID mark above the word BAID standing on the sea, with Negros Oriental and Siquijor on the horizon](docs/preview.jpg)
 
-**Tinta & Tela** ("ink & fabric" in Filipino) is a concept brand and website for a premium T-shirt printing studio that only serves Metro Manila. The site is built to sell the two things that make a printed shirt worth keeping: the quality of the blank and the quality of the print.
+**BAID** is Bisaya for *sharpen*, and it doubles as **Build · Automate · Iterate · Deploy**. It's a new clothing brand from Siquijor and Negros Oriental that makes dev-culture streetwear and takes small-batch custom print orders. This is its website.
 
 ## The brief
 
-Create a website for a Manila-only printing business that highlights the shirt and the print, with strong UI/UX and structure, plenty of motion, and a Canva-like, textured look.
+- A site for a Visayan clothing label that is just starting: a shirt supplier, small-batch printing and online selling, not a print factory.
+- Celebrate Bisaya roots and show that Bisaya and Tagalog are equals: different words, same meaning.
+- Make room for custom orders without pretending to have industrial machines.
+- Keep it fast. An earlier version felt heavy and laggy, so this one was rebuilt from scratch with performance as a requirement.
+- Look like a brand, not a template.
 
-## What I built
+## The idea: two sides of a coin
 
-- **A textured, collage-style design system.** Paper grain, fibres, halftone dots, torn-paper seams, washi tape, die-cut stickers, rubber stamps, registration and crop marks. Every texture is generated in code (canvas, CSS and SVG), so the site uses no stock photos.
-- **Vector shirt mockups.** Three fits (classic, regular, boxy) drawn in SVG with folds, double-needle stitching, a ribbed collar and a printed neck label. Prints sit under the fabric shading, so they look printed rather than pasted on.
-- **A hero that prints itself.** An animated squeegee pulls the print onto the shirt, then a wet-ink sheen sweeps across. Tap the shirt to re-print it in another colourway.
-- **The shirt, up close.** Blank and colour pickers, a guided hotspot tour of the construction details, a draggable loupe that magnifies the actual knit, a GSM gauge, a size chart and a "hold it to the light" comparison.
-- **The print, compared.** Macro close-ups of screen print, DTF and DTG with ratings, plus a wash-test slider that cracks and fades a typical print beside a well-cured one (labelled as an illustration).
-- **A scroll-driven process story.** One stage walks through upload, the proof and its approval stamp, the screen and squeegee, curing and quality checks, then bagging and delivery across Manila.
-- **A Canva-style design studio.** Templates, text in five fonts with ink colours and curved text, Manila-themed stickers (jeepney, sampaguita, halo-halo, kape and more), logo uploads, drag/resize/rotate with snapping guides, layers, undo/redo, keyboard shortcuts, front and back, live pricing and autosave.
-- **Honest pricing.** An estimate builder covering quantity tiers, screen setup, rush orders and delivery, summarised on a thermal-receipt card.
-- **Manila only, on purpose.** A hex map of Metro Manila's 16 cities and 1 municipality, with an area checker that understands districts and landmarks (Cubao, BGC, Alabang) and politely turns away addresses outside the metro.
-- **A complete order flow.** A validated request form (Philippine mobile numbers) that picks up the studio design and flips into an order ticket, ready to email or copy.
-- **One shared state.** Pick a blank or colour anywhere and the studio, pricing, order form and floating summary all follow.
+The hero is a coin above the sea between Negros Oriental and Siquijor. One face is the moon: **BAID Wear**, the brand, at night. Flip it and it becomes the sun: **BAID Print**, custom orders, by day. The whole site turns with it (colours, navigation and content), and either side can be linked to directly.
+
+## What's on each side
+
+**Wear: the brand**
+
+- **Three lines**, each named in Tagalog with its Bisaya twin on the tag: LIKHA (to create · *himo*) for builders, SURI (to examine · *susi*) for security, data and QA people, and LUTAS (to solve · *sulbad*) for backend engineers and late-night debuggers.
+- **Drop 01**, organised by version codes (CORE T-V1, LIKHA T-V1, SURI T-V1, LUTAS T-V1). Every design has its own title, story, colourways and front and back views.
+- **Pareho ra**, a Bisaya / Tagalog / English dictionary of the brand words: *baid* = *hasa*, *himo* = *likha*, *susi* = *suri*, *sulbad* = *lutas*.
+- **Release details**: the master mark, a dictionary-style neck print, version codes and a woven hem tag, plus a git-style release log for upcoming capsules and links to the official stores.
+
+**Print: custom orders**
+
+- Small-batch services from one piece: barkada, family, event and team shirts.
+- A price list with quantity tiers and add-ons, and a quick-quote calculator that copies the quote for pasting into Messenger.
+- A **shirt preview tool**: type a line or pick a Bisaya or Tagalog phrase, upload a logo, choose the shirt colour, drag the design into place and download the mockup.
+- Ordering explained as a Messenger-style chat, with turnaround, shipping, payment and an FAQ.
 
 ## Screenshots
 
-| The shirt | The print |
+| | |
 | --- | --- |
-| ![Shirt section with hotspot tour and a loupe magnifying the knit](docs/shirt.jpg) | ![Screen print, DTF and DTG macro close-ups](docs/print-methods.jpg) |
-| ![Wash test: a typical print cracked and faded beside a crisp one](docs/wash-test.jpg) | ![Process stage mid-scroll: curing, checks and a printed shirt](docs/process.jpg) |
+| ![The Print side by day: a sun coin above PA-PRINT TA on a bright sea](docs/print-hero.jpg) | ![Three hang-tag cards for the LIKHA, SURI and LUTAS lines](docs/lines.jpg) |
+| ![Drop 01 product cards with mockups of the CORE and LIKHA tees](docs/drop.jpg) | ![Pareho ra: Bisaya and Tagalog words side by side](docs/pareho.jpg) |
+| ![Neck print close-up and the details that tag every release](docs/details.jpg) | ![Price list and quick-quote calculator](docs/prices.jpg) |
+| ![Shirt preview tool with a Bisaya phrase on a black tee](docs/preview-tool.jpg) | ![Ordering explained as a Messenger-style chat](docs/order.jpg) |
 
-| Design studio | Sample designs |
-| --- | --- |
-| ![Canva-style studio with a selected sticker on a black tee](docs/studio.jpg) | ![Gallery of sample designs pinned on a halftone board](docs/gallery.jpg) |
-| ![Pricing builder with a thermal-receipt estimate](docs/pricing.jpg) | ![Metro Manila hex map with a delivery route to Taguig](docs/coverage.jpg) |
+![Mobile views: the Wear hero, a Drop 01 product card and the Print hero](docs/mobile.jpg)
 
-![Mobile views: hero, design studio and coverage map](docs/mobile.jpg)
+## Design and build notes
+
+- **Product photos without a photo shoot.** The tees are vector drawings with folds, stitching, washes and printed neck labels, rendered once to small WebP images. The browser loads pictures instead of drawing shirts live.
+- **Light by design.** No animation or smooth-scroll libraries: CSS transitions, a 3D CSS coin flip and one IntersectionObserver for reveals. The production build ships about 9 KB of gzipped JavaScript and 9 KB of gzipped CSS, and in Chromium testing there were no long tasks while loading or scrolling.
+- **Accessible.** Semantic sections, keyboard support for the side switch, filters, colour pickers and the preview canvas, visible focus states, and a reduced-motion mode.
 
 ## Tech
 
-- Vite and vanilla JavaScript modules
-- GSAP (ScrollTrigger, SplitText) and Lenis smooth scrolling for motion
-- Hand-built SVG for shirts, stickers, prints and the map; canvas-painted textures
-- Lucide icons and self-hosted variable fonts (Archivo, Fraunces, Caveat, Space Mono)
-- Unit tests (node:test) for the pricing model and the Metro Manila area lookup
-- Static build, set up for Cloudflare Workers static assets
-
-## Accessibility and performance
-
-Semantic landmarks and headings, full keyboard support (tabs, radio groups, the area combobox, the FAQ accordion and studio shortcuts), visible focus states, live regions for results, and a reduced-motion mode that shows everything without animation. Textures are painted once at load, and every graphic is vector, so the page stays sharp at any size.
+Vite, vanilla JavaScript, hand-written CSS, SVG and Canvas 2D, self-hosted Unbounded, Geist and Geist Mono fonts, a static build set up for Cloudflare Workers, and unit tests (node:test) for the quote calculator.
 
 ## Status
 
-Concept site and portfolio piece. The brand, prices, turnaround times and contact details were written for the concept and are not a real business.
+The site is ready to launch while the brand's stores open. Prices, print rates, store links and contact details are placeholders until then.

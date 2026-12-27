@@ -1,12 +1,12 @@
 /* BAID Print: the light side */
 
 .phero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: center; gap: 32px clamp(32px, 6vw, 96px); min-height: min(calc(100svh - var(--top-h)), 680px); padding-block: clamp(36px, 7vh, 88px) clamp(28px, 6vh, 64px); }
-.phero__title { max-width: 12ch; margin-top: 14px; font: 400 clamp(3rem, 1.4rem + 5.4vw, 6.8rem)/0.9 var(--f-head); text-transform: uppercase; }
+.phero__title { max-width: 12ch; margin-top: 14px; font: 800 clamp(3rem, 1.4rem + 5.4vw, 6.8rem)/0.9 var(--f-display); text-transform: uppercase; }
 .phero__sub { max-width: 52ch; margin-top: 18px; color: var(--muted); font-size: 18px; }
 .phero__facts { border-top: 3px solid var(--fg); }
 .phero__facts div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .phero__facts dt { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-.phero__facts dd { font: 400 32px/1 var(--f-head); text-align: right; }
+.phero__facts dd { font: 800 26px/1 var(--f-display); letter-spacing: -0.03em; text-align: right; }
 .phero__facts small { display: block; margin-top: 4px; color: var(--muted); font: 400 12px var(--f-body); }
 
 .psec { padding-top: var(--sec); }
@@ -15,7 +15,7 @@
 .svc { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); margin-top: 32px; }
 .svc article { padding-top: 16px; border-top: 1px solid var(--line); }
 .svc__qty { font: 600 12px var(--f-body); letter-spacing: 0.14em; text-transform: uppercase; }
-.svc h3 { margin-top: 10px; font: 400 27px/1 var(--f-head); text-transform: uppercase; }
+.svc h3 { margin-top: 10px; font: 800 27px/1 var(--f-display); text-transform: uppercase; }
 .svc p:last-child { margin-top: 8px; color: var(--muted); }
 
 .prices { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 72px); margin-top: 32px; }
@@ -23,7 +23,7 @@
 .table tr.is-best td:first-child::before { content: "→ "; }
 .table .addon { white-space: nowrap; }
 .calc { display: grid; align-self: start; gap: 14px; padding: 28px; background: var(--panel); }
-.calc__h { font: 400 30px var(--f-head); text-transform: uppercase; }
+.calc__h { font: 800 30px var(--f-display); text-transform: uppercase; }
 .calc__qty { display: grid; gap: 6px; font-weight: 600; }
 .calc__qty input { height: 52px; padding: 0 14px; border: 1px solid var(--fg); border-radius: 0; background: var(--bg); font-size: 20px; }
 .calc__opts { display: grid; gap: 10px; padding: 0; border: 0; }
@@ -64,7 +64,7 @@ select.input { width: auto; }
 
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); margin-top: 32px; counter-reset: step; }
 .steps li { display: grid; align-content: start; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); counter-increment: step; }
-.steps li::before { content: counter(step); font: 400 44px/1 var(--f-head); }
+.steps li::before { content: counter(step); color: var(--spark); font: 500 13px/1 var(--f-mono); }
 .steps b { font-size: 17px; }
 .steps span { color: var(--muted); }
 
@@ -91,3 +91,14 @@ main:has(> .flip:last-child) + .foot { margin-top: 0; }
   .svc, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) { .svc, .steps { grid-template-columns: 1fr; } }
+
+.phero__title, .svc h3, .calc__h { letter-spacing: -0.035em; }
+.phero__title { font-size: clamp(2.6rem, 1.2rem + 4.4vw, 5.6rem); }
+.svc h3 { font-size: 22px; }
+.calc__h { font-size: 24px; }
+.calc { border-radius: 22px; }
+.tool__stage { border-radius: 22px; overflow: hidden; }
+.seg { border-radius: 999px; overflow: hidden; }
+.input, .calc__qty input { border-radius: 12px; }
+.phrase button { border-radius: 10px; }
+.upload { border-radius: 999px; }

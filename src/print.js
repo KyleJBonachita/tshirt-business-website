@@ -1,5 +1,5 @@
 import "@fontsource-variable/unbounded/index.css";
-import "@fontsource/anton/400.css";
+import "@fontsource-variable/geist-mono/index.css";
 import "./styles/base.css";
 import "./styles/print.css";
 

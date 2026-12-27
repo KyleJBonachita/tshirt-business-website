@@ -1,7 +1,5 @@
 // Runs inside Chromium: draws one mockup at a time for render.mjs to capture.
 import "@fontsource-variable/unbounded/index.css";
-import "@fontsource-variable/geist/index.css";
-import "@fontsource-variable/geist-mono/index.css";
 import { installDefs, renderShirt, geometry } from "./shirt.js";
 import { PRODUCTS, SHADES, BLANK_SHADES, art } from "./designs.js";
 
@@ -55,7 +53,5 @@ window.mock = {
 
 await Promise.all([
   document.fonts.load("900 52px 'Unbounded Variable'"),
-  document.fonts.load("500 12px 'Geist Variable'"),
-  document.fonts.load("600 12px 'Geist Mono Variable'"),
 ]);
 window.ready = true;

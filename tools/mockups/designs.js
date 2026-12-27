@@ -18,8 +18,8 @@ const tee = (id, href, w, h) => ({ id, back: { href, w, h }, fit: "regular", sha
 export const PRODUCTS = [
   tee("core-t-v1", "prints/back-island-of-fire.png", 11, 13.45),
   tee("likha-t-v1", "prints/back-make-it-first.png", 11, 12.94),
-  tee("likha-t-v2", "prints/back-one-ring.png", 11, 10.52),
-  tee("likha-t-v3", "prints/back-greatest-likha.png", 11, 12.37),
+  tee("likha-t-v2", "prints/back-best-version.png", 11, 13.29),
+  tee("likha-t-v3", "prints/back-one-ring.png", 11, 10.52),
 ];
 
 // ny is the shirt's neck line (geometry(fit).labelY); the front collar seam sits 52 units below it.

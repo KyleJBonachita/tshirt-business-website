@@ -2,7 +2,7 @@
   "name": "baid",
   "version": "1.0.0",
   "private": true,
-  "description": "BAID: dev-culture streetwear and small-batch custom prints from Siquijor and Negros Oriental.",
+  "description": "BAID: black tees about sharpening your craft, plus BAID Print custom shirts from 1 piece.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,8 +14,7 @@
     "vite": "7.3.8"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.1",
-    "@fontsource-variable/geist-mono": "5.3.1",
-    "@fontsource-variable/unbounded": "5.3.1"
+    "@fontsource-variable/unbounded": "5.3.1",
+    "@fontsource/anton": "5.3.1"
   }
 }

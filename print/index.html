@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAID Print · Custom shirts from 1 piece</title>
+    <meta name="description" content="BAID Print: your own design on a shirt, from 1 piece. Prices up front, a free mockup and nationwide shipping." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BAID Print · Custom shirts from 1 piece" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="is-light">
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 100 100">
+        <g transform="translate(50 50)">
+          <g transform="rotate(-18)">
+            <rect x="-46" y="-17" width="92" height="34" rx="15" fill="none" stroke="currentColor" stroke-width="7" />
+            <path d="M-30,5 H30" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" opacity=".55" />
+          </g>
+          <g fill="currentColor" stroke="var(--mark-bg, transparent)" stroke-width="7" paint-order="stroke" stroke-linejoin="round">
+            <path d="M-9,-42 L6,-42 L-12,42 L-27,42 Z" />
+            <path d="M14,-42 L29,-42 L11,42 L-4,42 Z" />
+          </g>
+          <path d="M36,-34 l9,-9 M42,-22 l12,-2 M27,-44 l2,-12" stroke="var(--spark, currentColor)" stroke-width="5" stroke-linecap="round" fill="none" />
+        </g>
+      </symbol>
+    </svg>
+
+    <header class="top">
+      <div class="top__in">
+        <a class="logo" href="/" aria-label="BAID, home">
+          <svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg>
+          <span class="logo__word">BAID<sup>™</sup> <small>Print</small></span>
+        </a>
+        <nav class="top__nav" id="menu" aria-label="Main">
+          <a href="#prices">Prices</a>
+          <a href="#preview">Preview</a>
+          <a href="#order">How to order</a>
+          <a href="#faq">FAQ</a>
+          <a class="top__print" href="/">BAID Wear</a>
+        </nav>
+        <div class="sides" aria-label="Two sides of BAID">
+          <a href="/">Wear</a>
+          <a href="/print/" aria-current="page">Print</a>
+        </div>
+        <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="phero wrap" aria-labelledby="phero-title">
+        <div class="phero__text">
+          <p class="kicker">BAID Print · the other side of BAID</p>
+          <h1 class="phero__title" id="phero-title">Your design on a shirt, from 1 piece.</h1>
+          <p class="phero__sub">Barkada, family, reunions, events, teams and small brands. Good cotton tees, full-colour prints, a free mockup before we print, and shipping anywhere in the Philippines.</p>
+          <div class="hero__cta">
+            <a class="btn btn--dark" href="#prices">See prices</a>
+            <a class="link" href="#preview">Preview your shirt</a>
+          </div>
+        </div>
+        <dl class="phero__facts">
+          <div><dt>From</dt><dd><span class="peso">₱</span>260 <small>per shirt at 50+</small></dd></div>
+          <div><dt>Minimum</dt><dd>1 piece</dd></div>
+          <div><dt>Ready in</dt><dd>3–5 days <small>rush 1–2</small></dd></div>
+        </dl>
+      </section>
+
+      <section class="wrap psec" id="services" aria-labelledby="services-title">
+        <div class="sec-head"><h2 class="h2" id="services-title">What we print</h2></div>
+        <div class="svc">
+          <article><p class="svc__qty">1+ pc</p><h3>One-offs</h3><p>Gifts, your own design, a name on the back. Isa ra? Sige ra.</p></article>
+          <article><p class="svc__qty">10–50 pcs</p><h3>Barkada and family</h3><p>Reunions, birthdays, outings, church and school events.</p></article>
+          <article><p class="svc__qty">Names + numbers</p><h3>Teams and orgs</h3><p>Small team packs with a name or number on each shirt.</p></article>
+          <article><p class="svc__qty">12+ pcs</p><h3>Small brands</h3><p>Your first drop, printed in a small run before you go big.</p></article>
+        </div>
+      </section>
+
+      <section class="wrap psec" id="prices" aria-labelledby="prices-title">
+        <div class="sec-head"><h2 class="h2" id="prices-title">Prices</h2><p class="sec-head__meta">Regular cotton tee + one full-colour print up to A4</p></div>
+        <div class="prices">
+          <div>
+            <table class="table" id="tiers"></table>
+            <table class="table" id="addons"></table>
+            <p class="note">Basic layout help is free. Custom illustration is quoted separately.</p>
+          </div>
+          <form class="calc" id="calc" aria-labelledby="calc-title">
+            <h3 class="calc__h" id="calc-title">Quick quote</h3>
+            <label class="calc__qty"><span>How many shirts?</span><input type="number" name="qty" min="1" max="5000" value="12" inputmode="numeric" /></label>
+            <fieldset class="calc__opts" id="calc-opts"><legend>Options</legend></fieldset>
+            <label class="check"><input type="checkbox" name="rush" /><span>Rush order, ready in 1–2 days</span><small>+20%</small></label>
+            <output class="calc__out" id="calc-out" for="calc" aria-live="polite"></output>
+            <button class="btn btn--dark btn--block" type="button" id="calc-send">Copy quote for Messenger</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="wrap psec" id="preview" aria-labelledby="preview-title">
+        <div class="sec-head"><h2 class="h2" id="preview-title">Preview your shirt</h2></div>
+        <p class="sec-lead">Type a line, pick a Bisaya or Tagalog phrase, or upload your logo. Drag it into place, then download the mockup and send it with your order.</p>
+        <div class="tool" id="tool">
+          <div class="tool__stage">
+            <canvas id="tool-canvas" width="720" height="720" aria-label="Shirt preview. Drag the design or use the arrow keys to move it."></canvas>
+            <div class="seg tool__sides" role="group" aria-label="Shirt side">
+              <button type="button" aria-pressed="true" data-side="front">Front</button>
+              <button type="button" aria-pressed="false" data-side="back">Back</button>
+            </div>
+          </div>
+          <div class="tool__panel">
+            <div class="tool__group">
+              <p class="tool__label">Shirt colour</p>
+              <div class="swatches" id="tool-shades" role="radiogroup" aria-label="Shirt colour"></div>
+            </div>
+            <div class="tool__group">
+              <label class="tool__label" for="tool-text">Your text</label>
+              <input class="input" id="tool-text" type="text" maxlength="40" placeholder="Type something…" autocomplete="off" />
+              <div class="tool__row">
+                <select class="input" id="tool-font" aria-label="Font"><option value="display">Wide</option><option value="sans">Tall</option><option value="mono">Typewriter</option></select>
+                <div class="swatches" id="tool-inks" role="radiogroup" aria-label="Ink colour"></div>
+              </div>
+            </div>
+            <div class="tool__group">
+              <p class="tool__label">Or pick a phrase</p>
+              <div class="tool__phrases" id="tool-phrases"></div>
+            </div>
+            <div class="tool__group">
+              <label class="upload"><input type="file" id="tool-file" accept="image/png,image/jpeg,image/webp,image/svg+xml" /><span>Upload a logo</span></label>
+              <label class="tool__label" for="tool-size">Size</label>
+              <input class="range" id="tool-size" type="range" min="30" max="160" value="100" />
+            </div>
+            <div class="tool__actions">
+              <button type="button" class="btn btn--dark" id="tool-download">Download mockup</button>
+              <button type="button" class="btn btn--line" id="tool-clear">Clear</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap psec" id="order" aria-labelledby="order-title">
+        <div class="sec-head"><h2 class="h2" id="order-title">How to order</h2></div>
+        <ol class="steps">
+          <li><b>Message us</b><span>Send your design (or describe it), how many shirts and the sizes.</span></li>
+          <li><b>Get a mockup and a price</b><span>Free. We fix the layout with you until it's right.</span></li>
+          <li><b>Pay 50% to start</b><span>GCash, Maya or bank transfer. The balance is due before shipping.</span></li>
+          <li><b>We print and ship</b><span>3–5 days after you approve, then nationwide by courier. Pickup in Siquijor or Dumaguete by appointment.</span></li>
+        </ol>
+        <div class="actions" id="order-ctas"></div>
+      </section>
+
+      <section class="wrap psec" id="faq" aria-labelledby="faq-title">
+        <div class="sec-head"><h2 class="h2" id="faq-title">Questions</h2></div>
+        <div class="faq">
+          <details><summary>What's the minimum order?</summary><p>One piece. Prices drop at 6, 20 and 50 pieces.</p></details>
+          <details><summary>How long does it take?</summary><p>3–5 days after you approve the mockup, plus shipping. Rush orders take 1–2 days for 20% more.</p></details>
+          <details><summary>What file should I send?</summary><p>A PNG with a transparent background at 300 dpi works best, or PDF, AI or SVG. A clear photo or a sketch is fine too; we'll clean it up.</p></details>
+          <details><summary>How are the shirts printed?</summary><p>Full-colour heat-press transfers. They're soft, stretch with the shirt and last when you wash inside out in cold water.</p></details>
+          <details><summary>Do you ship outside the Visayas?</summary><p>Yes, anywhere in the Philippines by courier. Shipping is quoted with your order.</p></details>
+        </div>
+      </section>
+
+      <section class="flip flip--dark" aria-labelledby="flip-title">
+        <div class="wrap flip__in">
+          <div>
+            <p class="kicker">The other side</p>
+            <h2 class="h2" id="flip-title">BAID Wear</h2>
+          </div>
+          <div>
+            <p>Our own black tees, each with a story on the back. Drop 01 is open for pre-order.</p>
+            <a class="btn btn--light" href="/#shop">Shop Drop 01</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot__grid">
+        <div class="foot__brand">
+          <a class="logo" href="/" aria-label="BAID, home"><svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg><span class="logo__word">BAID<sup>™</sup></span></a>
+          <p>Sharpen your craft.</p>
+        </div>
+        <nav aria-label="Wear"><p class="foot__h">Wear</p><a href="/#shop">Drop 01</a><a href="/#about">What is BAID?</a><a href="/#lines">The lines</a></nav>
+        <nav aria-label="Print"><p class="foot__h">Print</p><a href="#prices">Prices</a><a href="#preview">Preview your shirt</a><a href="#order">How to order</a></nav>
+        <div id="foot-follow"><p class="foot__h">Follow</p></div>
+      </div>
+      <div class="wrap foot__base"><span>© 2026 BAID™</span><span>Prices are a starting guide; your quote is final.</span></div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/print.js"></script>
+  </body>
+</html>

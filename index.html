@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="en" data-side="wear">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BAID™ · Streetwear from Siquijor × Negros Oriental</title>
-    <meta name="description" content="BAID is Bisaya for sharpen. Black tees with a story on the back, designed between Siquijor and Negros Oriental, plus small-batch custom prints from 1 piece." />
-    <meta name="theme-color" content="#070b14" />
+    <title>BAID™ · Sharpen your craft</title>
+    <meta name="description" content="BAID is Bisaya for “to sharpen.” Black tees with a story on the back, for anyone getting better at what they do. Drop 01 is open for pre-order." />
+    <meta name="theme-color" content="#0d0d0d" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="BAID™ · Drop 01" />
-    <meta property="og:description" content="Four black tees with a story on the back: Island of Fire, Make It First, One Ring at a Time and You Are Your Greatest Likha." />
+    <meta property="og:title" content="BAID™ · Sharpen your craft" />
+    <meta property="og:description" content="Drop 01: Island of Fire, Make It First, Create the Best Version of You and One Ring at a Time." />
+    <meta property="og:image" content="/img/look/hero-island-of-fire.webp" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preload" as="image" href="/img/lookbook/one-ring-river.webp" fetchpriority="high" />
-    <script>
-      if (/^#(print|services|prices|preview|order|print-faq)$/.test(location.hash)) document.documentElement.dataset.side = "print";
-    </script>
+    <link rel="preload" as="image" href="/img/look/hero-island-of-fire.webp" media="(min-width: 701px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/img/look/core-t-v1.webp" media="(max-width: 700px)" fetchpriority="high" />
   </head>
-  <body>
+  <body class="is-dark">
     <a class="skip" href="#main">Skip to content</a>
-
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <symbol id="mark" viewBox="0 0 100 100">
         <g transform="translate(50 50)">
@@ -29,482 +27,183 @@
             <path d="M-9,-42 L6,-42 L-12,42 L-27,42 Z" />
             <path d="M14,-42 L29,-42 L11,42 L-4,42 Z" />
           </g>
-          <path d="M36,-34 l9,-9 M42,-22 l12,-2 M27,-44 l2,-12" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none" />
+          <path d="M36,-34 l9,-9 M42,-22 l12,-2 M27,-44 l2,-12" stroke="var(--spark, currentColor)" stroke-width="5" stroke-linecap="round" fill="none" />
         </g>
-      </symbol>
-      <symbol id="tee" viewBox="0 0 48 48">
-        <path d="M17 6 L8 10 L3 19 L10 22 L12 20 V42 H36 V20 L38 22 L45 19 L40 10 L31 6 C29.5 9.2 27 10.8 24 10.8 C21 10.8 18.5 9.2 17 6 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
-      </symbol>
-      <symbol id="coin-moon" viewBox="0 0 200 200">
-        <defs>
-          <radialGradient id="moon" cx=".38" cy=".34" r=".78"><stop offset="0" stop-color="#f6f8fd" /><stop offset=".68" stop-color="#cdd7ea" /><stop offset="1" stop-color="#97a8c8" /></radialGradient>
-          <path id="ring-w" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
-        </defs>
-        <circle cx="100" cy="100" r="98" fill="url(#moon)" />
-        <g fill="#6e82af" fill-opacity=".22"><circle cx="58" cy="68" r="15" /><circle cx="142" cy="136" r="11" /><circle cx="128" cy="58" r="6" /><circle cx="70" cy="146" r="7" /></g>
-        <circle cx="100" cy="100" r="89" fill="none" stroke="#141e3c" stroke-opacity=".22" stroke-width="1.4" />
-        <text font-family="Geist Mono Variable, ui-monospace, monospace" font-size="11" font-weight="600" fill="#26345a" fill-opacity=".75"><textPath href="#ring-w" textLength="482" lengthAdjust="spacing">BAID™ · WEAR · SHARPEN YOUR CRAFT ·</textPath></text>
-        <use href="#mark" x="56" y="56" width="88" height="88" color="#15203a" style="--mark-bg: #d6deee" />
-      </symbol>
-      <symbol id="coin-sun" viewBox="0 0 200 200">
-        <defs>
-          <radialGradient id="sunface" cx=".38" cy=".34" r=".78"><stop offset="0" stop-color="#fff6c2" /><stop offset=".6" stop-color="#ffd23f" /><stop offset="1" stop-color="#ffa800" /></radialGradient>
-          <path id="ring-p" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
-        </defs>
-        <circle cx="100" cy="100" r="98" fill="url(#sunface)" />
-        <circle cx="100" cy="100" r="89" fill="none" stroke="#5a3200" stroke-opacity=".25" stroke-width="1.4" />
-        <text font-family="Geist Mono Variable, ui-monospace, monospace" font-size="11" font-weight="600" fill="#4a2d00" fill-opacity=".8"><textPath href="#ring-p" textLength="482" lengthAdjust="spacing">BAID™ · PRINT · PA-PRINT TA · FROM 1 PC ·</textPath></text>
-        <use href="#mark" x="56" y="56" width="88" height="88" color="#141414" style="--mark-bg: #ffd23f" />
       </symbol>
     </svg>
 
-    <header class="top" data-top>
-      <a class="brand" href="#top" aria-label="BAID, back to top">
-        <svg class="brand__mark" aria-hidden="true"><use href="#mark" /></svg>
-        <span class="brand__word">BAID<sup>™</sup></span>
-      </a>
-      <div class="seg switch" role="tablist" aria-label="Choose a side of BAID">
-        <span class="switch__coin" aria-hidden="true"></span>
-        <button role="tab" id="tab-wear" aria-controls="side-wear" aria-selected="true" data-go="wear">Wear</button>
-        <button role="tab" id="tab-print" aria-controls="side-print" aria-selected="false" tabindex="-1" data-go="print">Print</button>
+    <header class="top">
+      <div class="top__in">
+        <a class="logo" href="/" aria-label="BAID, home">
+          <svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg>
+          <span class="logo__word">BAID<sup>™</sup></span>
+        </a>
+        <nav class="top__nav" id="menu" aria-label="Main">
+          <a href="#shop">Shop</a>
+          <a href="#about">About</a>
+          <a href="#lines">Lines</a>
+          <a class="top__print" href="/print/">BAID Print</a>
+        </nav>
+        <div class="sides" aria-label="Two sides of BAID">
+          <a href="/" aria-current="page">Wear</a>
+          <a href="/print/">Print</a>
+        </div>
+        <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
-      <nav class="top__nav" aria-label="Sections">
-        <ul class="top__links" data-for="wear">
-          <li><a href="#shop">Shop</a></li>
-          <li><a href="#story">Stories</a></li>
-          <li><a href="#collect">Collect</a></li>
-          <li><a href="#sizes">Sizes</a></li>
-        </ul>
-        <ul class="top__links" data-for="print">
-          <li><a href="#services">Services</a></li>
-          <li><a href="#prices">Prices</a></li>
-          <li><a href="#preview">Preview</a></li>
-          <li><a href="#order">How to order</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn--accent btn--sm top__cta" data-for="wear" href="#shop">Shop Drop 01</a>
-      <a class="btn btn--accent btn--sm top__cta" data-for="print" href="#order">Get a quote</a>
-      <button class="top__menu" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><span></span><span></span></button>
     </header>
 
-    <div class="sheet" id="sheet" hidden>
-      <nav aria-label="Menu">
-        <p class="label sheet__label">Wear</p>
-        <a href="#shop">Shop Drop 01</a><a href="#story">Stories</a><a href="#collect">Start collecting</a><a href="#sizes">Size guide</a><a href="#pareho">Pareho ra</a><a href="#stores">Where to buy</a>
-        <p class="label sheet__label">Print</p>
-        <a href="#services">Services</a><a href="#prices">Prices</a><a href="#preview">Preview your shirt</a><a href="#order">How to order</a><a href="#print-faq">FAQ</a>
-      </nav>
-    </div>
-
     <main id="main">
-      <div id="top">
-        <!-- ================= WEAR HERO: the lookbook ================= -->
-        <section class="hero-wear" data-for="wear" aria-labelledby="hero-title">
-          <div class="sky sky--night" aria-hidden="true"><span class="stars"></span><span class="stars stars--b"></span></div>
-          <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <svg class="land" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-            <path class="land__far" d="M0,220 L0,150 C40,142 70,120 110,104 C140,92 160,60 182,34 L196,22 L210,40 C220,52 228,50 238,36 L252,18 L268,44 C290,80 330,104 380,122 C440,144 520,156 600,170 L700,186 L700,220 Z" />
-            <path class="land__near" d="M860,220 L880,196 C930,178 980,170 1030,160 C1080,150 1110,132 1150,128 C1190,124 1220,136 1260,140 C1310,146 1360,160 1440,170 L1440,220 Z" />
-          </svg>
-          <div class="wrap hero-wear__inner">
-            <div class="hero-wear__copy">
-              <p class="hero-wear__drop"><span class="chip chip--drop">Drop 01</span> Four tees · pre-order open</p>
-              <h1 class="hero-wear__word" id="hero-title">BAID</h1>
-              <p class="hero__def"><span class="mono">/ba·id/</span> Bisaya: to sharpen, to hone.</p>
-              <p class="hero-wear__lede">Black tees with a story on the back. Designed between Siquijor and Negros Oriental for people who keep sharpening their craft.</p>
-              <div class="hero__ctas">
-                <a class="btn btn--accent" href="#shop">Shop Drop 01</a>
-                <a class="btn btn--line" href="#story">Read the stories</a>
-              </div>
-            </div>
-            <div class="look" id="look">
-              <button class="coin coin--look" type="button" data-flip aria-label="Flip the coin to BAID Print, custom orders">
-                <span class="coin__face coin__face--wear"><svg aria-hidden="true"><use href="#coin-moon" /></svg></span>
-                <span class="coin__face coin__face--print"><svg aria-hidden="true"><use href="#coin-sun" /></svg></span>
-              </button>
-              <p class="look__flip" aria-hidden="true">flip for custom prints ↻</p>
-              <figure class="look__frame">
-                <div class="look__slides" id="look-slides"></div>
-                <figcaption class="look__cap" id="look-cap" aria-live="polite"></figcaption>
-              </figure>
-              <div class="look__thumbs" id="look-thumbs" role="group" aria-label="Lookbook"></div>
-            </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <picture>
+          <source media="(max-width: 700px)" srcset="/img/look/core-t-v1.webp" width="1080" height="1350" />
+          <img class="hero__img" src="/img/look/hero-island-of-fire.webp" width="2400" height="1350" alt="A man stands on a Siquijor beach with his back to the camera, wearing the black Island of Fire tee, looking across the sea to Negros." fetchpriority="high" />
+        </picture>
+        <div class="hero__text wrap">
+          <p class="kicker">Drop 01 · Four tees · Pre-order open</p>
+          <h1 class="hero__title" id="hero-title">Sharpen your<br />craft.</h1>
+          <p class="hero__sub">Baid is Bisaya for “to sharpen.” We make tees for people who keep getting better at what they do.</p>
+          <div class="hero__cta">
+            <a class="btn btn--light" href="#shop">Shop Drop 01</a>
+            <a class="link" href="#about">What does BAID mean?</a>
           </div>
-        </section>
+        </div>
+        <p class="hero__credit">CORE T-V1 “Island of Fire” · Siquijor, facing Negros</p>
+      </section>
 
-        <!-- ================= PRINT HERO: the coin by day ================= -->
-        <section class="hero" data-for="print" aria-label="BAID Print">
-          <div class="hero__sky">
-            <div class="sky sky--day" aria-hidden="true"><span class="dots"></span></div>
-            <div class="hero__coin">
-              <button class="coin" type="button" data-flip aria-label="Flip the coin back to BAID Wear, the brand">
-                <span class="coin__face coin__face--wear"><svg aria-hidden="true"><use href="#coin-moon" /></svg></span>
-                <span class="coin__face coin__face--print"><svg aria-hidden="true"><use href="#coin-sun" /></svg></span>
-              </button>
-              <p class="coin__hint" aria-hidden="true"><span>flip back to the brand</span></p>
-            </div>
-            <svg class="land" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-              <path class="land__far" d="M0,220 L0,150 C40,142 70,120 110,104 C140,92 160,60 182,34 L196,22 L210,40 C220,52 228,50 238,36 L252,18 L268,44 C290,80 330,104 380,122 C440,144 520,156 600,170 L700,186 L700,220 Z" />
-              <path class="land__near" d="M860,220 L880,196 C930,178 980,170 1030,160 C1080,150 1110,132 1150,128 C1190,124 1220,136 1260,140 C1310,146 1360,160 1440,170 L1440,220 Z" />
-              <g class="land__palms"><path d="M1190,128 q2,-18 6,-30 M1196,98 q-10,-2 -16,6 M1196,98 q10,-4 16,2 M1196,98 q-2,-10 -8,-14 M1196,98 q6,-8 14,-8" /><path d="M1236,134 q1,-14 4,-24 M1240,110 q-8,-2 -13,5 M1240,110 q8,-3 13,2 M1240,110 q4,-8 11,-7" /></g>
-            </svg>
-            <span class="land__tag land__tag--l" aria-hidden="true">Negros Oriental</span>
-            <span class="land__tag land__tag--r" aria-hidden="true">Siquijor</span>
-            <h1 class="wordmark wordmark--print">PA-PRINT TA</h1>
-          </div>
-          <div class="hero__sea">
-            <span class="glint" aria-hidden="true"></span>
-            <span class="reflection reflection--print" aria-hidden="true">PA-PRINT TA</span>
-            <div class="hero__copy">
-              <p class="hero__def"><span class="mono">BAID PRINT</span> Bisaya + Tagalog for "let’s get it printed."</p>
-              <p class="hero__lede">Custom shirts from <b>1 piece</b>: barkada, family, events, teams. Printed in small batches and shipped anywhere in the Philippines.</p>
-              <div class="hero__ctas">
-                <a class="btn btn--accent" href="#prices">See prices</a>
-                <a class="btn btn--line" href="#preview">Preview your shirt</a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
+      <section class="shop wrap" id="shop" aria-labelledby="shop-title">
+        <div class="sec-head">
+          <h2 class="h2" id="shop-title">Drop 01</h2>
+          <p class="sec-head__meta">4 black tees · ₱749 · S–2XL · Pre-order</p>
+        </div>
+        <p class="sec-lead">The same BAID logo on the chest, a different story on the back. Tap a tee for its story, sizes and photos.</p>
+        <ul class="items" id="products"></ul>
+        <p class="note">The photos are mockups made before the first batch. Real photos come with the first run.</p>
+        <div class="buy">
+          <p class="buy__h">Where to buy</p>
+          <ul class="buy__list" id="store-links"></ul>
+        </div>
+      </section>
 
-      <!-- ================= WEAR ================= -->
-      <div class="side" id="side-wear" role="tabpanel" aria-labelledby="tab-wear">
-        <section class="section story" id="story" aria-labelledby="story-title">
-          <div class="wrap">
-            <div class="story__grid">
-              <figure class="story__photo" data-reveal>
-                <img src="/img/lookbook/island-of-fire-cliff-wide.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A man sitting on a cliff above green valleys and a volcano, wearing the Island of Fire tee" />
-                <figcaption><span class="chip">CORE T-V1</span> Island of Fire</figcaption>
-              </figure>
-              <div class="story__copy">
-                <p class="path">baid / wear / stories</p>
-                <h2 class="h2" id="story-title">Isla del Fuego.</h2>
-                <p class="lead">Siquijor was once called the Island of Fire. The story goes that sailors saw the whole island glowing at night, and the light came from fireflies in the molave trees.</p>
-                <p class="lead">Every BAID tee starts like that: one true story, drawn by hand, printed on the back. Small lights, all together, make an island glow.</p>
-                <div class="actions"><a class="btn btn--accent" href="#core-t-v1">Shop Island of Fire</a><a class="btn btn--line" href="#shop">See all four</a></div>
-              </div>
-            </div>
-          </div>
-        </section>
+      <figure class="band">
+        <img src="/img/look/one-ring-beach.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="A woman on a Siquijor beach under a tree branch, back to the camera, wearing the LIKHA T-V3 tree-ring tee." />
+        <figcaption>LIKHA T-V3 “One Ring at a Time” · Siquijor</figcaption>
+      </figure>
 
-        <section class="section section--alt" id="shop" aria-labelledby="shop-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / wear / drop-01</p>
-                <h2 class="h2" id="shop-title">Drop 01</h2>
-                <p class="lead">Four black tees, version one of everything. Same front logo on every tee; the story is on the back.</p>
-                <p class="note">Photos are mockups of the first run. Real photos come with the first batch.</p>
-              </div>
-              <div class="seg" role="group" aria-label="Filter by line">
-                <button type="button" aria-pressed="true" data-filter="all">All</button>
-                <button type="button" aria-pressed="false" data-filter="core">Core</button>
-                <button type="button" aria-pressed="false" data-filter="likha">Likha</button>
-              </div>
-            </header>
-            <div class="products" id="products"></div>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="wrap about__grid">
+          <div class="about__word">
+            <h2 class="kicker" id="about-title">What is BAID?</h2>
+            <p class="about__big" lang="ceb">baid</p>
+            <p class="about__pron"><span>/ba·íd/</span> Bisaya · verb</p>
+            <p class="about__def">To sharpen. To hone a blade on a whetstone, stroke after stroke, until it cuts clean.</p>
           </div>
-        </section>
-
-        <section class="section" id="collect" aria-labelledby="collect-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / wear / collect</p>
-                <h2 class="h2" id="collect-title">Start collecting.</h2>
-                <p class="lead">Every BAID tee belongs to a line and has a version. Lines are named in Tagalog with their Bisaya twin on the tag. LIKHA is out now; SURI and LUTAS are next.</p>
-              </div>
-            </header>
-            <div class="grid grid--3">
-              <article class="card tag" style="--c: var(--likha)" data-reveal>
-                <p class="chip chip--line">BAID // LIKHA · out now</p>
-                <h3 class="tag__name">LIKHA</h3>
-                <p class="tag__def"><span class="mono">li·kha</span> to create <span class="chip chip--twin">Bisaya: himo</span></p>
-                <dl class="tag__spec">
-                  <div><dt class="label">For</dt><dd>Builders, makers and anyone starting something from scratch.</dd></div>
-                  <div><dt class="label">Drop 01</dt><dd class="mono">T-V1 · T-V2 · T-V3</dd></div>
-                </dl>
-              </article>
-              <article class="card tag" style="--c: var(--suri)" data-reveal>
-                <p class="chip chip--line">BAID // SURI · next</p>
-                <h3 class="tag__name">SURI</h3>
-                <p class="tag__def"><span class="mono">su·ri</span> to examine <span class="chip chip--twin">Bisaya: susi</span></p>
-                <dl class="tag__spec">
-                  <div><dt class="label">For</dt><dd>The careful ones: security, data, QA and anyone who checks twice.</dd></div>
-                  <div><dt class="label">Drop</dt><dd class="mono">In the works</dd></div>
-                </dl>
-              </article>
-              <article class="card tag" style="--c: var(--lutas)" data-reveal>
-                <p class="chip chip--line">BAID // LUTAS · later</p>
-                <h3 class="tag__name">LUTAS</h3>
-                <p class="tag__def"><span class="mono">lu·tas</span> to solve <span class="chip chip--twin">Bisaya: sulbad</span></p>
-                <dl class="tag__spec">
-                  <div><dt class="label">For</dt><dd>Problem solvers and late-night fixers who don't stop until it works.</dd></div>
-                  <div><dt class="label">Drop</dt><dd class="mono">Planned</dd></div>
-                </dl>
-              </article>
-            </div>
-
-            <h3 class="subhead" id="readtag-title">How to read a BAID piece</h3>
-            <div class="grid grid--4" aria-labelledby="readtag-title">
-              <article class="card mini" data-reveal>
-                <div class="mini__visual"><span class="chip chip--code">LIKHA T-V2</span></div>
-                <h4 class="mini__title">Version code</h4>
-                <p>Line, garment and version. T is for tee; hoodies and jerseys get their own letters.</p>
-              </article>
-              <article class="card mini" data-reveal>
-                <div class="mini__visual"><span class="mini__quote">“One Ring at a Time”</span></div>
-                <h4 class="mini__title">Theme title</h4>
-                <p>Every version has its own title and story, so no two tees feel the same.</p>
-              </article>
-              <article class="card mini" data-reveal>
-                <div class="mini__visual mini__visual--img"><img src="/img/labels/core-t-v1.webp" width="800" height="480" loading="lazy" decoding="async" alt="Inside neck print: BAID, size M, 100% cotton, ba·id to sharpen" /></div>
-                <h4 class="mini__title">Neck print</h4>
-                <p>No scratchy tag: the brand, size and fabric are printed inside the neck.</p>
-              </article>
-              <article class="card mini" data-reveal>
-                <div class="mini__visual"><svg class="mini__mark" aria-hidden="true"><use href="#mark" /></svg></div>
-                <h4 class="mini__title">Master mark</h4>
-                <p>The whetstone-and-slash mark on the left chest of every BAID tee.</p>
-              </article>
-            </div>
+          <div class="about__text">
+            <h3>What it is</h3>
+            <p>BAID is a clothing brand about getting better at what you do. Every tee carries one idea on the back, made for students, workers, parents, artists and builders: anyone working on their craft.</p>
+            <h3>Where it came from</h3>
+            <p>BAID started in the Visayas, between Siquijor and Negros Oriental. There, baid is an everyday word: it's what you do to a bolo before a day of work. The brand comes from there, but it's made for everyone, wherever you're from and whatever language you grew up with.</p>
+            <h3>Why we call it BAID</h3>
+            <p>Because nobody is born sharp. A blade gets sharp one stroke at a time, and so do people: practice, mistakes, second tries. The name also reads as <b>Build · Automate · Iterate · Deploy</b>, the loop that software gets made in. It's the same loop anyone grows in.</p>
           </div>
-        </section>
+        </div>
+        <div class="wrap anatomy" aria-label="How to read the BAID logo">
+          <svg class="anatomy__mark" aria-hidden="true"><use href="#mark" /></svg>
+          <dl class="anatomy__notes">
+            <div><dt>The stone</dt><dd>The whetstone you baid on. Skill isn't a gift; it's sharpened every day.</dd></div>
+            <div><dt>The two strokes</dt><dd>The work itself, and the // that joins BAID to its lines: BAID // LIKHA.</dd></div>
+            <div><dt>The sparks</dt><dd>The moment steel meets stone and you get a little better. Always orange.</dd></div>
+          </dl>
+        </div>
+      </section>
 
-        <section class="section section--alt" id="sizes" aria-labelledby="sizes-title">
-          <div class="wrap">
-            <div class="grid grid--split grid--middle">
-              <div>
-                <header class="head">
-                  <div class="head__text">
-                    <p class="path">baid / wear / sizes</p>
-                    <h2 class="h2" id="sizes-title">Find your size.</h2>
-                    <p class="lead">Regular fit, true to size. Want it loose like streetwear? Go one size up.</p>
-                  </div>
-                </header>
-                <p class="note">Measure a tee you love: lay it flat, then measure armpit to armpit (width) and the top of the shoulder to the hem (length). Sizes can vary by about half an inch.</p>
-              </div>
-              <table class="card pricetable sizetable" id="size-table"></table>
-            </div>
-          </div>
-        </section>
+      <section class="lines wrap" id="lines" aria-labelledby="lines-title">
+        <div class="sec-head">
+          <h2 class="h2" id="lines-title">What are you sharpening?</h2>
+        </div>
+        <p class="sec-lead">BAID is the craft. Each line is a different way to sharpen it. The names are Tagalog, with a Bisaya twin on the tag, because likha and himo mean the same thing.</p>
+        <div class="lines__grid">
+          <article class="line">
+            <p class="line__status is-on">Out now · 3 tees</p>
+            <h3 class="line__name">LIKHA</h3>
+            <p class="line__words"><span>likha</span><span>himo</span><span>to create</span></p>
+            <p>For makers: anyone building something from scratch, whether it's a first app, a first painting or a first sari-sari store.</p>
+            <a class="link" href="#shop" data-filter-link="likha">Shop LIKHA</a>
+          </article>
+          <article class="line">
+            <p class="line__status">Next</p>
+            <h3 class="line__name">SURI</h3>
+            <p class="line__words"><span>suri</span><span>susi</span><span>to examine</span></p>
+            <p>For the curious and the careful: people who ask questions, check the details and test it twice before they call it done.</p>
+          </article>
+          <article class="line">
+            <p class="line__status">Later</p>
+            <h3 class="line__name">LUTAS</h3>
+            <p class="line__words"><span>lutas</span><span>sulbad</span><span>to solve</span></p>
+            <p>For problem solvers: fixers, debuggers and anyone who stays up until it finally works.</p>
+          </article>
+        </div>
+        <p class="lines__core"><b>And CORE:</b> BAID's own tees, about where the brand comes from. Island of Fire is the first.</p>
+      </section>
 
-        <section class="section pareho" id="pareho" aria-labelledby="pareho-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / wear / pareho-ra</p>
-                <h2 class="h2" id="pareho-title">Lahi ang pulong, pareho ra ang pasabot.</h2>
-                <p class="lead lead--twin">Iba ang salita, pareho lang ang ibig sabihin.</p>
-                <p class="label pareho__en">Different words, same meaning</p>
-              </div>
-            </header>
-            <div class="grid grid--2 grid--middle">
-              <div class="prose">
-                <p>BAID started between Siquijor and Negros Oriental. The brand speaks Bisaya, the lines speak Tagalog, and every shirt says the same thing.</p>
-                <p>Whatever language you grew up with, the craft is the same. <b>Pareho ra ta. Pareho lang tayo.</b></p>
-              </div>
-              <div class="card dict" data-reveal>
-                <div class="dict__row dict__row--head label"><span>Bisaya</span><span>Tagalog</span><span>English</span></div>
-                <div class="dict__row"><b>baid</b><b>hasa</b><span>to sharpen</span></div>
-                <div class="dict__row" style="--c: var(--likha)"><b>himo</b><b>likha</b><span>to create</span></div>
-                <div class="dict__row" style="--c: var(--suri)"><b>susi</b><b>suri</b><span>to examine</span></div>
-                <div class="dict__row" style="--c: var(--lutas)"><b>sulbad</b><b>lutas</b><span>to solve</span></div>
-              </div>
-            </div>
-          </div>
-        </section>
+      <figure class="band band--tall">
+        <img src="/img/look/siquijor-sunset.webp" width="1200" height="1000" loading="lazy" decoding="async" alt="Sunset over the sea at a Siquijor beach, framed by leaning coconut palms and a rope swing." />
+        <figcaption>Siquijor, where BAID started</figcaption>
+      </figure>
 
-        <section class="section section--alt" id="stores" aria-labelledby="stores-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / wear / where-to-buy</p>
-                <h2 class="h2" id="stores-title">Where to buy</h2>
-                <p class="lead">BAID designs are original. Buy only from our official stores, and if you spot them anywhere else, tell us.</p>
-              </div>
-            </header>
-            <div class="grid grid--4" id="store-links"></div>
+      <section class="flip" aria-labelledby="flip-title">
+        <div class="wrap flip__in">
+          <div>
+            <p class="kicker">The other side</p>
+            <h2 class="h2" id="flip-title">BAID Print</h2>
           </div>
-        </section>
-      </div>
-
-      <!-- ================= PRINT ================= -->
-      <div class="side" id="side-print" role="tabpanel" aria-labelledby="tab-print" hidden>
-        <section class="section section--sun" id="services" aria-labelledby="services-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / print / services</p>
-                <h2 class="h2" id="services-title">Small batches, done right.</h2>
-                <p class="lead">No giant machines and no 100-piece minimums. Good blanks, full-colour heat-press prints, and a real person checking every shirt before it ships.</p>
-              </div>
-            </header>
-            <div class="grid grid--3">
-              <article class="card service" data-reveal>
-                <div class="service__icon" aria-hidden="true"><svg><use href="#tee" /></svg><b>1</b></div>
-                <p class="chip">1+ pc</p>
-                <h3 class="h3">Isa ra? Sige ra.</h3>
-                <p>One-off shirts: gifts, your own design, a name on the back.</p>
-              </article>
-              <article class="card service" data-reveal>
-                <div class="service__icon service__icon--group" aria-hidden="true"><svg><use href="#tee" /></svg><svg><use href="#tee" /></svg><svg><use href="#tee" /></svg></div>
-                <p class="chip">10–50 pcs</p>
-                <h3 class="h3">Barkada, pamilya, event</h3>
-                <p>Reunions, birthdays, outings, church and school events.</p>
-              </article>
-              <article class="card service" data-reveal>
-                <div class="service__icon" aria-hidden="true"><svg><use href="#tee" /></svg><b>07</b></div>
-                <p class="chip">Names + numbers</p>
-                <h3 class="h3">Team and org shirts</h3>
-                <p>Small team packs with a name or number on each shirt.</p>
-              </article>
-            </div>
+          <div>
+            <p>Your own design on a shirt, from 1 piece. For barkada, family, reunions, events and teams, shipped anywhere in the Philippines.</p>
+            <a class="btn btn--dark" href="/print/">Go to BAID Print</a>
           </div>
-        </section>
-
-        <section class="section" id="prices" aria-labelledby="prices-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / print / prices</p>
-                <h2 class="h2" id="prices-title">Prices, up front.</h2>
-                <p class="lead">A regular cotton tee with one full-colour print up to A4. The more you order, the less each shirt costs.</p>
-              </div>
-            </header>
-            <div class="grid grid--split">
-              <div class="pricing">
-                <table class="card pricetable" id="tiers"></table>
-                <table class="card pricetable" id="addons"></table>
-                <p class="note">Basic layout help is free. Custom illustration is quoted separately.</p>
-              </div>
-              <form class="card calc" id="calc" aria-labelledby="calc-title">
-                <h3 class="h3" id="calc-title">Quick quote</h3>
-                <label class="calc__qty"><span class="label">How many shirts?</span><input type="number" name="qty" min="1" max="5000" value="12" inputmode="numeric" /></label>
-                <fieldset class="calc__opts" id="calc-opts"><legend class="label">Options</legend></fieldset>
-                <label class="check"><input type="checkbox" name="rush" /><span>Rush order, ready in 1–2 days</span><small>+20%</small></label>
-                <output class="calc__out" id="calc-out" for="calc" aria-live="polite"></output>
-                <button class="btn btn--accent btn--block" type="button" id="calc-send">Copy quote for Messenger</button>
-              </form>
-            </div>
-          </div>
-        </section>
-
-        <section class="section section--alt" id="preview" aria-labelledby="preview-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / print / preview</p>
-                <h2 class="h2" id="preview-title">See it before we print it.</h2>
-                <p class="lead">Type a line, pick a Bisaya or Tagalog phrase, or upload your logo. Drag it into place, then download the mockup and send it with your order.</p>
-              </div>
-            </header>
-            <div class="grid grid--split tool" id="tool">
-              <div class="card tool__stage">
-                <canvas id="tool-canvas" width="720" height="720" aria-label="Shirt preview. Drag the design or use the arrow keys to move it."></canvas>
-                <div class="seg seg--float tool__sides" role="group" aria-label="Shirt side">
-                  <button type="button" aria-pressed="true" data-side="front">Front</button>
-                  <button type="button" aria-pressed="false" data-side="back">Back</button>
-                </div>
-                <p class="label tool__hint">Drag to move</p>
-              </div>
-              <div class="card tool__panel">
-                <div class="tool__group">
-                  <p class="label">Shirt colour</p>
-                  <div class="swatches swatches--lg" id="tool-shades" role="radiogroup" aria-label="Shirt colour"></div>
-                </div>
-                <div class="tool__group">
-                  <label class="label" for="tool-text">Your text</label>
-                  <input class="input" id="tool-text" type="text" maxlength="40" placeholder="Type something…" autocomplete="off" />
-                  <div class="tool__row">
-                    <select class="input input--select" id="tool-font" aria-label="Font"><option value="display">Bold</option><option value="sans">Clean</option><option value="mono">Code</option></select>
-                    <div class="swatches" id="tool-inks" role="radiogroup" aria-label="Ink colour"></div>
-                  </div>
-                </div>
-                <div class="tool__group">
-                  <p class="label">Or pick a phrase</p>
-                  <div class="tool__phrases" id="tool-phrases"></div>
-                </div>
-                <div class="tool__group">
-                  <label class="upload"><input type="file" id="tool-file" accept="image/png,image/jpeg,image/webp,image/svg+xml" /><span>Upload a logo</span></label>
-                  <label class="label" for="tool-size">Size</label>
-                  <input class="range" id="tool-size" type="range" min="30" max="160" value="100" />
-                </div>
-                <div class="tool__actions">
-                  <button type="button" class="btn btn--accent" id="tool-download">Download mockup</button>
-                  <button type="button" class="btn btn--line" id="tool-clear">Clear</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section section--sun" id="order" aria-labelledby="order-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / print / order</p>
-                <h2 class="h2" id="order-title">Ordering is a chat.</h2>
-                <p class="lead">No forms to fight with. Message us, get a mockup and a price, pay the downpayment, and we print.</p>
-              </div>
-            </header>
-            <div class="grid grid--2 grid--middle">
-              <div>
-                <dl class="card rows">
-                  <div><dt class="label">Turnaround</dt><dd>3–5 days after you approve the mockup. Rush: 1–2 days.</dd></div>
-                  <div><dt class="label">Shipping</dt><dd>Nationwide by courier. Pickup in Siquijor or Dumaguete by appointment.</dd></div>
-                  <div><dt class="label">Payment</dt><dd>50% down by GCash, Maya or bank transfer, balance before shipping.</dd></div>
-                </dl>
-                <div class="actions" id="order-ctas"></div>
-              </div>
-              <div class="card chat" data-reveal aria-label="Example order conversation">
-                <div class="chat__top"><svg aria-hidden="true"><use href="#mark" /></svg><b>BAID Print</b><span>usually replies within the day</span></div>
-                <p class="msg msg--in">Hi! Pa-print ko 12 pcs para sa reunion.</p>
-                <p class="msg msg--out">Hello! Sige. Send your design or describe it, plus the sizes.</p>
-                <p class="msg msg--in msg--file"><span>mockup-reunion.png</span></p>
-                <p class="msg msg--out">Here's your mockup. 12 × ₱320 = ₱3,840. Send 50% via GCash to start.</p>
-                <p class="msg msg--in">Sige, go!</p>
-                <p class="msg msg--out">Printing now. Ships in 3–5 days. Salamat!</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="print-faq" aria-labelledby="faq-title">
-          <div class="wrap">
-            <header class="head">
-              <div class="head__text">
-                <p class="path">baid / print / faq</p>
-                <h2 class="h2" id="faq-title">Pangutana?</h2>
-                <p class="lead">Questions, in Bisaya. Answers, in plain English.</p>
-              </div>
-            </header>
-            <div class="faq">
-              <details class="card"><summary>What's the minimum order?</summary><p>One piece. Prices drop at 6, 20 and 50 pieces.</p></details>
-              <details class="card"><summary>How long does it take?</summary><p>3–5 days after you approve the mockup, plus shipping. Rush orders take 1–2 days for 20% more.</p></details>
-              <details class="card"><summary>What file should I send?</summary><p>A PNG with a transparent background at 300 dpi works best, or PDF, AI or SVG. A clear photo or a sketch is fine too; we'll clean it up.</p></details>
-              <details class="card"><summary>How are the shirts printed?</summary><p>Full-colour heat-press transfers. They're soft, stretch with the shirt and last when you wash inside out in cold water.</p></details>
-              <details class="card"><summary>Do you ship outside the Visayas?</summary><p>Yes, anywhere in the Philippines by courier. Shipping is quoted with your order.</p></details>
-            </div>
-          </div>
-        </section>
-      </div>
+        </div>
+      </section>
     </main>
+
+    <dialog class="pd" id="pd" aria-labelledby="pd-title">
+      <div class="pd__in">
+        <div class="pd__gallery">
+          <img class="pd__img" id="pd-img" src="" alt="" width="1080" height="1350" />
+          <div class="pd__thumbs" id="pd-thumbs" role="group" aria-label="Photos"></div>
+        </div>
+        <div class="pd__info">
+          <p class="kicker" id="pd-code"></p>
+          <h2 class="pd__title" id="pd-title"></h2>
+          <p class="pd__price"><b id="pd-price"></b> <span id="pd-status"></span></p>
+          <fieldset class="pd__sizes">
+            <legend>Size</legend>
+            <div id="pd-sizes"></div>
+          </fieldset>
+          <div class="pd__buy" id="pd-buy"></div>
+          <h3 class="pd__h">The story</h3>
+          <p class="pd__story" id="pd-story"></p>
+          <dl class="pd__details" id="pd-details"></dl>
+          <details class="pd__guide">
+            <summary>Size guide (inches, measured flat)</summary>
+            <table class="table" id="pd-size-table"></table>
+          </details>
+        </div>
+        <button class="pd__close" type="button" id="pd-close" aria-label="Close">Close</button>
+      </div>
+    </dialog>
 
     <footer class="foot">
       <div class="wrap foot__grid">
         <div class="foot__brand">
-          <a class="brand" href="#top" aria-label="BAID, back to top"><svg class="brand__mark" aria-hidden="true"><use href="#mark" /></svg><span class="brand__word">BAID<sup>™</sup></span></a>
-          <p>Sharpen your craft. Pareho ra ta.</p>
+          <a class="logo" href="/" aria-label="BAID, home"><svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg><span class="logo__word">BAID<sup>™</sup></span></a>
+          <p>Sharpen your craft.</p>
         </div>
-        <nav class="foot__col" aria-label="Wear"><p class="label">Wear</p><a href="#shop">Shop Drop 01</a><a href="#story">Stories</a><a href="#collect">Start collecting</a><a href="#sizes">Size guide</a><a href="#stores">Where to buy</a></nav>
-        <nav class="foot__col" aria-label="Print"><p class="label">Print</p><a href="#services">Services</a><a href="#prices">Prices</a><a href="#preview">Preview</a><a href="#order">How to order</a><a href="#print-faq">FAQ</a></nav>
-        <div class="foot__col" id="foot-follow"><p class="label">Follow</p></div>
+        <nav aria-label="Wear"><p class="foot__h">Wear</p><a href="#shop">Drop 01</a><a href="#about">What is BAID?</a><a href="#lines">The lines</a></nav>
+        <nav aria-label="Print"><p class="foot__h">Print</p><a href="/print/">BAID Print</a><a href="/print/#prices">Prices</a><a href="/print/#preview">Preview your shirt</a></nav>
+        <div id="foot-follow"><p class="foot__h">Follow</p></div>
       </div>
-      <div class="wrap foot__base"><span>© 2026 BAID™ · Siquijor × Negros Oriental</span><span>Lookbook photos from Pexels (Raša St, Cahyo Rizki Pramudya, Namfon Sasimaporn) with BAID mockups.</span></div>
+      <div class="wrap foot__base"><span>© 2026 BAID™</span><span>Photos: Pexels. The tees on the models are mockups.</span></div>
     </footer>
-
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/home.js"></script>
   </body>
 </html>

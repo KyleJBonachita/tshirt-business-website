@@ -141,7 +141,7 @@ a { color: inherit; }
 
 /* ---------- segmented control (side switch, filters, views, tool sides) ---------- */
 .seg { position: relative; display: inline-flex; gap: 2px; padding: 4px; border-radius: var(--r-pill); background: var(--seg-bg); }
-.seg button { position: relative; z-index: 1; min-height: 32px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: none; color: var(--fg-2); font: 600 0.86rem/1 var(--f-sans); cursor: pointer; transition: color 0.25s, background-color 0.25s; }
+.seg button { position: relative; z-index: 1; min-height: 32px; padding: 0 14px; white-space: nowrap; border: 0; border-radius: var(--r-pill); background: none; color: var(--fg-2); font: 600 0.86rem/1 var(--f-sans); cursor: pointer; transition: color 0.25s, background-color 0.25s; }
 .seg button:hover { color: var(--fg); }
 .seg button[aria-pressed="true"] { background: var(--seg-on); color: var(--seg-on-fg); }
 .seg--float { position: absolute; background: rgb(0 0 0 / 0.5); }

@@ -1,0 +1,243 @@
+[
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-island-of-fire.png",
+  "out": "public/img/lookbook/core-t-v1-model.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-make-it-first.png",
+  "out": "public/img/lookbook/likha-t-v1-model.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-one-ring.png",
+  "out": "public/img/lookbook/likha-t-v2-model.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-greatest-likha.png",
+  "out": "public/img/lookbook/likha-t-v3-model.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-t-shirt-sitting-on-rock-7125273/ (Cahyo Rizki Pramudya) · download w=2400",
+  "photo": "tools/lookbook/photos/pexels-7125273.jpg",
+  "design": "tools/mockups/prints/back-island-of-fire.png",
+  "out": "public/img/lookbook/island-of-fire-cliff.webp",
+  "cx": 1152,
+  "top": 975,
+  "width": 237,
+  "dark": 0.4,
+  "opacity": 0.92,
+  "crop": [
+   510,
+   0,
+   1280,
+   1600
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-t-shirt-sitting-on-rock-7125273/ (Cahyo Rizki Pramudya) · download w=2400",
+  "photo": "tools/lookbook/photos/pexels-7125273.jpg",
+  "design": "tools/mockups/prints/back-island-of-fire.png",
+  "out": "public/img/lookbook/island-of-fire-cliff-wide.webp",
+  "cx": 1152,
+  "top": 975,
+  "width": 237,
+  "dark": 0.4,
+  "opacity": 0.92,
+  "crop": [
+   0,
+   50,
+   2400,
+   1500
+  ],
+  "outW": 1600,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-woman-in-sunglasses-and-black-t-shirt-20442645/ (Namfon Sasimaporn) · download w=1600; its own print is painted out first",
+  "photo": "tools/lookbook/photos/pexels-20442645.jpg",
+  "design": "tools/mockups/prints/back-one-ring.png",
+  "out": "public/img/lookbook/one-ring-river.webp",
+  "inpaint": [
+   380,
+   1290,
+   720,
+   960
+  ],
+  "inpaintThr": 0.28,
+  "cx": 740,
+  "top": 1372,
+  "width": 430,
+  "crop": [
+   150,
+   400,
+   1300,
+   1625
+  ],
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-island-of-fire.png",
+  "out": "public/img/lookbook/core-t-v1-model-thumb.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 240,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-make-it-first.png",
+  "out": "public/img/lookbook/likha-t-v1-model-thumb.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 240,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-one-ring.png",
+  "out": "public/img/lookbook/likha-t-v2-model-thumb.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 240,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St) · download w=2388",
+  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "design": "tools/mockups/prints/back-greatest-likha.png",
+  "out": "public/img/lookbook/likha-t-v3-model-thumb.webp",
+  "cx": 1057,
+  "top": 1161,
+  "width": 591,
+  "crop": [
+   388,
+   627,
+   1343,
+   1679
+  ],
+  "outW": 240,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-a-man-in-black-t-shirt-sitting-on-rock-7125273/ (Cahyo Rizki Pramudya) · download w=2400",
+  "photo": "tools/lookbook/photos/pexels-7125273.jpg",
+  "design": "tools/mockups/prints/back-island-of-fire.png",
+  "out": "public/img/lookbook/island-of-fire-cliff-thumb.webp",
+  "cx": 1152,
+  "top": 975,
+  "width": 237,
+  "dark": 0.4,
+  "opacity": 0.92,
+  "crop": [
+   510,
+   0,
+   1280,
+   1600
+  ],
+  "outW": 240,
+  "quality": 0.78
+ },
+ {
+  "source": "https://www.pexels.com/photo/back-view-of-woman-in-sunglasses-and-black-t-shirt-20442645/ (Namfon Sasimaporn) · download w=1600; its own print is painted out first",
+  "photo": "tools/lookbook/photos/pexels-20442645.jpg",
+  "design": "tools/mockups/prints/back-one-ring.png",
+  "out": "public/img/lookbook/one-ring-river-thumb.webp",
+  "inpaint": [
+   380,
+   1290,
+   720,
+   960
+  ],
+  "inpaintThr": 0.28,
+  "cx": 740,
+  "top": 1372,
+  "width": 430,
+  "crop": [
+   150,
+   400,
+   1300,
+   1625
+  ],
+  "outW": 240,
+  "quality": 0.78
+ }
+]

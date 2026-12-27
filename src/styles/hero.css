@@ -90,3 +90,10 @@ html[data-side="print"] .hero__sea .btn--line { color: #0b1a2b; border-color: rg
   .land__tag { display: none; }
   .hero__sky { min-height: 50svh; }
 }
+
+/* Coins: two of them now (the moon on the lookbook arch, the sun over the Print sea). Arriving on a
+   side plays the flip from the other face. */
+.coin.is-arriving { transition: none !important; }
+html[data-side="print"] .coin.is-arriving { transform: rotateY(0deg); }
+html[data-side="wear"] .coin.is-arriving { transform: rotateY(180deg); }
+.coin__face svg { width: 100%; height: 100%; }

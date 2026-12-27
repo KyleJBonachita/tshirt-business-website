@@ -12,7 +12,7 @@ export function initSides() {
   const html = document.documentElement;
   const panels = { wear: document.getElementById("side-wear"), print: document.getElementById("side-print") };
   const tabs = [...document.querySelectorAll(".switch [role=\"tab\"]")];
-  const coin = document.querySelector(".coin");
+  const coins = [...document.querySelectorAll(".coin")];
   const meta = document.querySelector('meta[name="theme-color"]');
   const hero = document.getElementById("top");
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -27,13 +27,17 @@ export function initSides() {
       t.setAttribute("aria-selected", on);
       t.tabIndex = on ? 0 : -1;
     });
-    coin.setAttribute("aria-label", side === "wear" ? "Flip the coin to BAID Print, custom orders" : "Flip the coin back to BAID Wear, the brand");
     meta.content = THEME[side];
     document.title = TITLES[side];
+    // The coin on the new side starts on the old face, then flips over.
     if (changed && animate && !reduced) {
-      coin.classList.remove("is-flipping");
-      void coin.offsetWidth;
-      coin.classList.add("is-flipping");
+      coins.forEach((c) => {
+        c.classList.remove("is-flipping");
+        c.classList.add("is-arriving");
+        void c.offsetWidth;
+        c.classList.remove("is-arriving");
+        c.classList.add("is-flipping");
+      });
     }
     if (changed) window.dispatchEvent(new CustomEvent("baid:side", { detail: side }));
   }
@@ -45,7 +49,7 @@ export function initSides() {
     history.replaceState(null, "", side === "print" ? "#print" : location.pathname + location.search);
   }
 
-  coin.addEventListener("click", () => flipTo(html.dataset.side === "wear" ? "print" : "wear"));
+  coins.forEach((c) => c.addEventListener("click", () => flipTo(html.dataset.side === "wear" ? "print" : "wear")));
   document.addEventListener("click", (e) => {
     const go = e.target.closest("[data-go]");
     if (go) return flipTo(go.dataset.go);

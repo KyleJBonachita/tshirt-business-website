@@ -2,8 +2,8 @@
 import "@fontsource-variable/unbounded/index.css";
 import "@fontsource-variable/geist/index.css";
 import "@fontsource-variable/geist-mono/index.css";
-import { installDefs, renderShirt } from "./shirt.js";
-import { PRODUCTS, SHADES, BLANK_SHADES } from "./designs.js";
+import { installDefs, renderShirt, geometry } from "./shirt.js";
+import { PRODUCTS, SHADES, BLANK_SHADES, art } from "./designs.js";
 
 installDefs();
 const stage = document.getElementById("stage");
@@ -14,11 +14,14 @@ const pad = (svg, vb = "-14 -8 628 628") => svg.setAttribute("viewBox", vb);
 window.mock = {
   products: PRODUCTS.map((p) => ({ id: p.id, shades: p.shades })),
   blanks: BLANK_SHADES,
-  product(id, shade, side) {
+  async product(id, shade, side) {
     const p = byId[id];
     stage.style.width = stage.style.height = "800px";
-    stage.innerHTML = renderShirt({ color: SHADES[shade], fit: p.fit, side, print: p.art(shade, side), labelLines: p.label, wash: p.wash?.includes(shade) });
+    stage.innerHTML = renderShirt({ color: SHADES[shade], fit: p.fit, side, print: art(p, side, geometry(p.fit).labelY), labelLines: p.label });
     pad(stage.querySelector("svg"));
+    // wait for the print files inside the SVG before render.mjs takes the picture
+    await Promise.all([...stage.querySelectorAll("image")].map((im) => new Promise((res) => { const i = new Image(); i.onload = i.onerror = res; i.src = im.getAttribute("href"); })));
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   },
   // Preview-tool layers: "under" is the flat garment, "over" is shading, collar and outline.
   blank(shade, side, layer) {

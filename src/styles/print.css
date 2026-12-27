@@ -70,7 +70,7 @@
 .msg--in { justify-self: start; border-bottom-left-radius: 6px; background: #f0f0f0; }
 .msg--out { justify-self: end; border-bottom-right-radius: 6px; background: #0a7cff; color: #fff; }
 .msg--file span { display: inline-flex; align-items: center; gap: var(--sp-2); font: 500 0.85rem var(--f-mono); }
-.msg--file span::before { content: ""; width: 34px; height: 34px; border-radius: 8px; background: url("/img/drop01/likha-t-v1-balas-back.webp") center / 140% no-repeat, #e9e3d6; }
+.msg--file span::before { content: ""; width: 34px; height: 34px; border-radius: 8px; background: url("/img/drop01/likha-t-v1-gabii-back.webp") center / 140% no-repeat, #1c1d21; }
 
 /* FAQ */
 .faq { display: grid; gap: var(--sp-3); max-width: 860px; }

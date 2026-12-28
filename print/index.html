@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BAID Print · Custom shirts from 1 piece</title>
     <meta name="description" content="BAID Print: your own design on a shirt, from 1 piece. Prices up front, a free mockup and nationwide shipping." />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#f8eedb" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="BAID Print · Custom shirts from 1 piece" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
-  <body class="is-light">
+  <body class="page-print">
     <a class="skip" href="#main">Skip to content</a>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <symbol id="mark" viewBox="0 0 100 100">
@@ -28,24 +28,21 @@
       </symbol>
     </svg>
 
-    <header class="top">
-      <div class="top__in">
+    <header class="nav is-solid" data-nav>
+      <div class="nav__in">
         <a class="logo" href="/" aria-label="BAID, home">
           <svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg>
           <span class="logo__word">BAID<sup>™</sup> <small>Print</small></span>
         </a>
-        <nav class="top__nav" id="menu" aria-label="Main">
+        <nav class="nav__links" id="menu" aria-label="Main">
           <a href="#prices">Prices</a>
           <a href="#preview">Preview</a>
           <a href="#order">How to order</a>
           <a href="#faq">FAQ</a>
-          <a class="top__print" href="/">BAID Wear</a>
+          <a href="/#tees">BAID tees</a>
         </nav>
-        <div class="sides" aria-label="Two sides of BAID">
-          <a href="/">Wear</a>
-          <a href="/print/" aria-current="page">Print</a>
-        </div>
-        <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <a class="btn btn--sun btn--sm nav__cta" href="#prices">Get a quote</a>
+        <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
     </header>
 
@@ -56,7 +53,7 @@
           <h1 class="phero__title" id="phero-title">Your design on a shirt, from 1 piece.</h1>
           <p class="phero__sub">Barkada, family, reunions, events, teams and small brands. Good cotton tees, full-colour prints, a free mockup before we print, and shipping anywhere in the Philippines.</p>
           <div class="hero__cta">
-            <a class="btn btn--dark" href="#prices">See prices</a>
+            <a class="btn btn--sun" href="#prices">See prices</a>
             <a class="link" href="#preview">Preview your shirt</a>
           </div>
         </div>
@@ -159,32 +156,31 @@
         </div>
       </section>
 
-      <section class="flip flip--dark" aria-labelledby="flip-title">
-        <div class="wrap flip__in">
+      <section class="band band--sea printband" aria-labelledby="flip-title">
+        <div class="wrap printband__in">
           <div>
-            <p class="kicker">The other side</p>
-            <h2 class="h2" id="flip-title">BAID Wear</h2>
+            <p class="kicker kicker--light">The other side</p>
+            <h2 class="h2" id="flip-title">BAID tees</h2>
+            <p>Our own black tees, each with one idea on the back. Drop 01 is open for pre-order.</p>
           </div>
-          <div>
-            <p>Our own black tees, each with a story on the back. Drop 01 is open for pre-order.</p>
-            <a class="btn btn--light" href="/#shop">Shop Drop 01</a>
-          </div>
+          <a class="btn btn--sun" href="/#tees">See Drop 01</a>
         </div>
       </section>
     </main>
 
-    <footer class="foot">
-      <div class="foot__big" aria-hidden="true">BAID</div>
+    <footer class="band band--night foot">
+      <div class="foot__flies" aria-hidden="true"></div>
       <div class="wrap foot__grid">
         <div class="foot__brand">
           <a class="logo" href="/" aria-label="BAID, home"><svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg><span class="logo__word">BAID<sup>™</sup></span></a>
-          <p>Sharpen your craft.</p>
+          <p>Sharpen your craft. Amping!</p>
         </div>
-        <nav aria-label="Wear"><p class="foot__h">Wear</p><a href="/#shop">Drop 01</a><a href="/#about">What is BAID?</a><a href="/#lines">The lines</a></nav>
-        <nav aria-label="Print"><p class="foot__h">Print</p><a href="#prices">Prices</a><a href="#preview">Preview your shirt</a><a href="#order">How to order</a></nav>
+        <nav aria-label="BAID tees"><p class="foot__h">BAID tees</p><a href="/#tees">Drop 01</a><a href="/#about">What is BAID?</a><a href="/#lines">The lines</a></nav>
+        <nav aria-label="Print"><p class="foot__h">BAID Print</p><a href="#prices">Prices</a><a href="#preview">Preview your shirt</a><a href="#order">How to order</a></nav>
+        <nav aria-label="Help"><p class="foot__h">Help</p><a href="#faq">FAQ</a><a href="#order">Contact</a></nav>
         <div id="foot-follow"><p class="foot__h">Follow</p></div>
       </div>
-      <div class="wrap foot__base"><span>© 2026 BAID™</span><span>Prices are a starting guide; your quote is final.</span></div>
+      <div class="wrap foot__base"><span>© 2026 BAID™ · Siquijor, Philippines</span><span>Prices are a starting guide; your quote is final.</span></div>
     </footer>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script type="module" src="/src/print.js"></script>

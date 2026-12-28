@@ -1,907 +1,426 @@
 [
  {
   "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/tropical-beach-with-clear-blue-waters-in-siquijor-41039286/ (Siquijor beach, Negros across the strait)"
+   "https://www.pexels.com/video/man-in-black-t-shirt-and-tan-pants-9558739/ (MART PRODUCTION; frames at 12.8 s front and 7.1 s back)",
+   "https://www.pexels.com/photo/41039286/ (Siquijor beach, Negros across the strait)"
   ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "photo": "tools/lookbook/photos/mart-9558739-front.png",
   "print": {
-   "design": "tools/mockups/prints/back-island-of-fire.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
+   "design": "tools/mockups/prints/front-left-chest.png",
+   "cx": 872,
+   "top": 1155,
+   "width": 100
   },
   "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
+   "t0": 16,
+   "t1": 70,
+   "choke": 2,
+   "solid": [
+    [
+     636,
+     690,
+     128,
+     238
     ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/hero-island-of-fire.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-41039286.jpg",
-   "crop": [
-    0,
-    250,
-    2400,
-    1350
-   ],
-   "blur": 4,
-   "tint": 0.25
-  },
-  "size": [
-   2400,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 1590,
-   "bottom": 1500,
-   "height": 1170
-  },
-  "outW": 2400,
-  "quality": 0.8
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/tropical-beach-with-clear-blue-waters-in-siquijor-41039286/ (Siquijor beach, Negros across the strait)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-island-of-fire.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/core-t-v1.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-41039286.jpg",
-   "crop": [
-    900,
-    250,
-    1080,
-    1350
-   ],
-   "blur": 4,
-   "tint": 0.25
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 430,
-   "bottom": 1450,
-   "height": 1150
-  },
-  "outW": 1080,
-  "quality": 0.8
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/tropical-beach-with-clear-blue-waters-in-siquijor-41039286/ (Siquijor beach, Negros across the strait)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-island-of-fire.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/core-t-v1-640.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-41039286.jpg",
-   "crop": [
-    900,
-    250,
-    1080,
-    1350
-   ],
-   "blur": 4,
-   "tint": 0.25
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 430,
-   "bottom": 1450,
-   "height": 1150
-  },
-  "outW": 640,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/beach-cottage-beside-coconut-tree-12246415/ (beach hut under coconut palms, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-make-it-first.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v1.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-12246415.jpg",
-   "crop": [
-    0,
-    717,
-    2400,
-    3000
-   ],
-   "blur": 3,
-   "tint": 0.45,
-   "warm": [
-    1.04,
-    0.99,
-    0.97
+    [
+     690,
+     950,
+     100,
+     95
+    ]
    ]
   },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 790,
-   "bottom": 1430,
-   "height": 1100
-  },
-  "outW": 1080,
-  "quality": 0.8
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/beach-cottage-beside-coconut-tree-12246415/ (beach hut under coconut palms, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-make-it-first.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v1-640.webp",
   "scene": {
-   "photo": "tools/lookbook/photos/pexels-12246415.jpg",
-   "crop": [
-    0,
-    717,
-    2400,
-    3000
-   ],
-   "blur": 3,
-   "tint": 0.45,
-   "warm": [
-    1.04,
-    0.99,
-    0.97
-   ]
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 790,
-   "bottom": 1430,
-   "height": 1100
-  },
-  "outW": 640,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-one-ring.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v3.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
-   "crop": [
-    570,
-    1500,
-    1360,
-    1700
-   ],
-   "blur": 3,
-   "tint": 0.3
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 760,
-   "bottom": 1400,
-   "height": 1170
-  },
-  "outW": 1080,
-  "quality": 0.8
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-one-ring.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v3-640.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
-   "crop": [
-    570,
-    1500,
-    1360,
-    1700
-   ],
-   "blur": 3,
-   "tint": 0.3
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 760,
-   "bottom": 1400,
-   "height": 1170
-  },
-  "outW": 640,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-greatest-likha.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/likha-t-v4.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
+   "photo": "tools/lookbook/photos/pexels-41039286.jpg",
    "crop": [
     900,
-    1450,
-    1360,
-    1700
+    0,
+    1280,
+    1600
    ],
-   "blur": 3,
-   "tint": 0.3
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
   },
   "size": [
    1080,
    1350
   ],
   "place": {
-   "anchor": 1090,
+   "anchor": 712,
    "x": 540,
-   "bottom": 1450,
-   "height": 1150
+   "scale": 0.66,
+   "bottom": 1675.92
   },
+  "out": "public/img/look/baid-t-v1-front.webp",
   "outW": 1080,
   "quality": 0.8
  },
  {
   "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
+   "https://www.pexels.com/video/man-in-black-t-shirt-and-tan-pants-9558739/ (MART PRODUCTION; frames at 0.1 s front and 7.1 s back)",
+   "https://www.pexels.com/photo/41039286/ (Siquijor beach, Negros across the strait)"
   ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
+  "photo": "tools/lookbook/photos/mart-9558739-back.png",
   "print": {
-   "design": "tools/mockups/prints/back-greatest-likha.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
+   "design": "tools/mockups/prints/back-island-of-fire.png",
+   "cx": 750,
+   "top": 1088,
+   "width": 440
   },
   "key": {
-   "t0": 14,
-   "t1": 40
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
   },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/likha-t-v4-640.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
-   "crop": [
-    900,
-    1450,
-    1360,
-    1700
-   ],
-   "blur": 3,
-   "tint": 0.3
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 540,
-   "bottom": 1450,
-   "height": 1150
-  },
-  "outW": 640,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/cambugahay-falls-in-siquijor-philippines-14634010/ (Cambugahay Falls, Lazi, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-best-version.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/likha-t-v2.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14634010.jpg",
-   "crop": [
-    300,
-    875,
-    1860,
-    2325
-   ],
-   "blur": 4,
-   "tint": 0.4,
-   "gain": 0.94
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 640,
-   "bottom": 1450,
-   "height": 1150
-  },
-  "outW": 1080,
-  "quality": 0.8
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/cambugahay-falls-in-siquijor-philippines-14634010/ (Cambugahay Falls, Lazi, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-best-version.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "blacken": [
-   {
-    "box": [
-     250,
-     940,
-     1560,
-     640
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   }
-  ],
-  "out": "public/img/look/likha-t-v2-640.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14634010.jpg",
-   "crop": [
-    300,
-    875,
-    1860,
-    2325
-   ],
-   "blur": 4,
-   "tint": 0.4,
-   "gain": 0.94
-  },
-  "size": [
-   1080,
-   1350
-  ],
-  "place": {
-   "anchor": 1090,
-   "x": 640,
-   "bottom": 1450,
-   "height": 1150
-  },
-  "outW": 640,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/tropical-beach-with-clear-blue-waters-in-siquijor-41039286/ (Siquijor beach, Negros across the strait)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-one-ring.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/one-ring-beach.webp",
   "scene": {
    "photo": "tools/lookbook/photos/pexels-41039286.jpg",
    "crop": [
+    900,
     0,
-    250,
-    2400,
-    1350
+    1280,
+    1600
    ],
-   "blur": 4,
-   "tint": 0.3
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
   },
   "size": [
-   2400,
+   1080,
    1350
   ],
   "place": {
-   "anchor": 1228,
-   "x": 1650,
-   "bottom": 1410,
-   "height": 1110
+   "anchor": 750,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1675.92
   },
-  "outW": 2400,
+  "out": "public/img/look/baid-t-v1-back.webp",
+  "outW": 1080,
   "quality": 0.8
  },
  {
   "source": [
-   "https://www.pexels.com/photo/silhouetted-palm-trees-and-people-on-the-beach-at-sunset-15944471/ (sunset at a Siquijor beach)"
+   "https://www.pexels.com/video/a-woman-wearing-black-shirt-and-jeans-7316396/ (frames at 11.8 s front and 4.4 s back)",
+   "https://www.pexels.com/photo/39178325/ (beach with old trees, Central Visayas)"
   ],
-  "photo": "tools/lookbook/photos/pexels-15944471.jpg",
-  "out": "public/img/look/siquijor-sunset.webp",
-  "crop": [
-   0,
-   600,
-   2400,
-   2600
-  ],
-  "outW": 1200,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/beach-cottage-beside-coconut-tree-12246415/ (beach hut under coconut palms, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
+  "photo": "tools/lookbook/photos/mart-7316396-front.png",
   "print": {
-   "design": "tools/mockups/prints/back-make-it-first.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v1-wide.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-12246415.jpg",
-   "crop": [
-    0,
-    1300,
-    2400,
-    1350
-   ],
-   "blur": 3,
-   "tint": 0.45,
-   "warm": [
-    1.04,
-    0.99,
-    0.97
-   ]
-  },
-  "size": [
-   1920,
-   1080
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 1300,
-   "bottom": 1170,
-   "height": 930
-  },
-  "outW": 1920,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/cambugahay-falls-in-siquijor-philippines-14634010/ (Cambugahay Falls, Lazi, Siquijor)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-best-version.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
+   "design": "tools/mockups/prints/front-left-chest.png",
+   "cx": 628,
+   "top": 898,
+   "width": 100
   },
   "blacken": [
    {
     "box": [
-     250,
-     940,
-     1560,
-     640
+     0,
+     760,
+     1000,
+     1500
     ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
+    "below": 0.5,
+    "chroma": 0.1,
+    "gain": 0.5
    }
   ],
-  "out": "public/img/look/likha-t-v2-wide.webp",
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
+  },
   "scene": {
-   "photo": "tools/lookbook/photos/pexels-14634010.jpg",
+   "photo": "tools/lookbook/photos/pexels-39178325.jpg",
    "crop": [
+    700,
     0,
-    1500,
-    2400,
-    1350
+    1276,
+    1595
    ],
-   "blur": 4,
-   "tint": 0.4,
-   "gain": 0.94
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
   },
   "size": [
-   1920,
-   1080
+   1080,
+   1350
   ],
   "place": {
-   "anchor": 1090,
-   "x": 1290,
-   "bottom": 1170,
-   "height": 940
+   "anchor": 468,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1747.2
   },
-  "outW": 1920,
-  "quality": 0.78
+  "out": "public/img/look/likha-t-v1-front.webp",
+  "outW": 1080,
+  "quality": 0.8
  },
  {
   "source": [
-   "https://www.pexels.com/photo/7319032/ (back view of a woman in a plain black tee, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
+   "https://www.pexels.com/video/a-woman-wearing-black-shirt-and-jeans-7316396/ (frames at 11.8 s front and 4.4 s back)",
+   "https://www.pexels.com/photo/39178325/ (beach with old trees, Central Visayas)"
   ],
-  "photo": "tools/lookbook/photos/pexels-7319032.jpg",
+  "photo": "tools/lookbook/photos/mart-7316396-back.png",
   "print": {
    "design": "tools/mockups/prints/back-one-ring.png",
-   "cx": 1228,
-   "top": 436,
-   "width": 287
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
-  },
-  "out": "public/img/look/likha-t-v3-wide.webp",
-  "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
-   "crop": [
-    0,
-    1750,
-    2400,
-    1350
-   ],
-   "blur": 3,
-   "tint": 0.3
-  },
-  "size": [
-   1920,
-   1080
-  ],
-  "place": {
-   "anchor": 1228,
-   "x": 1300,
-   "bottom": 1170,
-   "height": 930
-  },
-  "outW": 1920,
-  "quality": 0.78
- },
- {
-  "source": [
-   "https://www.pexels.com/photo/back-view-of-a-man-in-black-crew-neck-t-shirt-and-black-pants-12738126/ (Raša St, studio)",
-   "https://www.pexels.com/photo/photo-of-people-at-the-beach-14579476/ (Siquijor beach with a palm-tree swing)"
-  ],
-  "photo": "tools/lookbook/photos/pexels-12738126.jpg",
-  "print": {
-   "design": "tools/mockups/prints/back-greatest-likha.png",
-   "cx": 1090,
-   "top": 1150,
-   "width": 550
-  },
-  "key": {
-   "t0": 14,
-   "t1": 40
+   "cx": 747,
+   "top": 884,
+   "width": 440
   },
   "blacken": [
    {
     "box": [
-     250,
-     940,
-     1560,
-     640
+     330,
+     760,
+     1060,
+     1500
     ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
-   },
-   {
-    "box": [
-     300,
-     1580,
-     1350,
-     2009
-    ],
-    "below": 0.36,
-    "chroma": 0.26,
-    "gain": 0.78
+    "below": 0.5,
+    "chroma": 0.1,
+    "gain": 0.5
    }
   ],
-  "out": "public/img/look/likha-t-v4-wide.webp",
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
+  },
   "scene": {
-   "photo": "tools/lookbook/photos/pexels-14579476.jpg",
+   "photo": "tools/lookbook/photos/pexels-39178325.jpg",
    "crop": [
+    700,
     0,
-    1750,
-    2400,
-    1350
+    1276,
+    1595
    ],
-   "blur": 3,
-   "tint": 0.3
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
   },
   "size": [
-   1920,
-   1080
+   1080,
+   1350
   ],
   "place": {
-   "anchor": 1090,
-   "x": 1350,
-   "bottom": 1170,
-   "height": 940
+   "anchor": 747,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1747.2
   },
-  "outW": 1920,
-  "quality": 0.78
+  "out": "public/img/look/likha-t-v1-back.webp",
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": [
+   "https://www.pexels.com/video/man-in-black-t-shirt-and-tan-pants-9558739/ (MART PRODUCTION; frames at 12.8 s front and 7.1 s back)",
+   "https://www.pexels.com/photo/20462939/ (rocky coastal cliffs, Philippines)"
+  ],
+  "photo": "tools/lookbook/photos/mart-9558739-front.png",
+  "print": {
+   "design": "tools/mockups/prints/front-left-chest.png",
+   "cx": 872,
+   "top": 1155,
+   "width": 100
+  },
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2,
+   "solid": [
+    [
+     636,
+     690,
+     128,
+     238
+    ],
+    [
+     690,
+     950,
+     100,
+     95
+    ]
+   ]
+  },
+  "scene": {
+   "photo": "tools/lookbook/photos/pexels-20462939.jpg",
+   "crop": [
+    500,
+    800,
+    1600,
+    2000
+   ],
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
+  },
+  "size": [
+   1080,
+   1350
+  ],
+  "place": {
+   "anchor": 712,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1675.92
+  },
+  "out": "public/img/look/likha-t-v2-front.webp",
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": [
+   "https://www.pexels.com/video/man-in-black-t-shirt-and-tan-pants-9558739/ (MART PRODUCTION; frames at 0.1 s front and 7.1 s back)",
+   "https://www.pexels.com/photo/20462939/ (rocky coastal cliffs, Philippines)"
+  ],
+  "photo": "tools/lookbook/photos/mart-9558739-back.png",
+  "print": {
+   "design": "tools/mockups/prints/back-greatest-likha.png",
+   "cx": 750,
+   "top": 1088,
+   "width": 440
+  },
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
+  },
+  "scene": {
+   "photo": "tools/lookbook/photos/pexels-20462939.jpg",
+   "crop": [
+    500,
+    800,
+    1600,
+    2000
+   ],
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
+  },
+  "size": [
+   1080,
+   1350
+  ],
+  "place": {
+   "anchor": 750,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1675.92
+  },
+  "out": "public/img/look/likha-t-v2-back.webp",
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": [
+   "https://www.pexels.com/video/a-woman-wearing-black-shirt-and-jeans-7316396/ (frames at 11.8 s front and 4.4 s back)",
+   "https://www.pexels.com/photo/28142697/ (bangka under coconut palms)"
+  ],
+  "photo": "tools/lookbook/photos/mart-7316396-front.png",
+  "print": {
+   "design": "tools/mockups/prints/front-left-chest.png",
+   "cx": 628,
+   "top": 898,
+   "width": 100
+  },
+  "blacken": [
+   {
+    "box": [
+     0,
+     760,
+     1000,
+     1500
+    ],
+    "below": 0.5,
+    "chroma": 0.1,
+    "gain": 0.5
+   }
+  ],
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
+  },
+  "scene": {
+   "photo": "tools/lookbook/photos/pexels-28142697.jpg",
+   "crop": [
+    480,
+    0,
+    1440,
+    1800
+   ],
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
+  },
+  "size": [
+   1080,
+   1350
+  ],
+  "place": {
+   "anchor": 468,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1747.2
+  },
+  "out": "public/img/look/likha-t-v3-front.webp",
+  "outW": 1080,
+  "quality": 0.8
+ },
+ {
+  "source": [
+   "https://www.pexels.com/video/a-woman-wearing-black-shirt-and-jeans-7316396/ (frames at 11.8 s front and 4.4 s back)",
+   "https://www.pexels.com/photo/28142697/ (bangka under coconut palms)"
+  ],
+  "photo": "tools/lookbook/photos/mart-7316396-back.png",
+  "print": {
+   "design": "tools/mockups/prints/back-make-it-first.png",
+   "cx": 747,
+   "top": 884,
+   "width": 440
+  },
+  "blacken": [
+   {
+    "box": [
+     330,
+     760,
+     1060,
+     1500
+    ],
+    "below": 0.5,
+    "chroma": 0.1,
+    "gain": 0.5
+   }
+  ],
+  "key": {
+   "t0": 16,
+   "t1": 70,
+   "choke": 2
+  },
+  "scene": {
+   "photo": "tools/lookbook/photos/pexels-28142697.jpg",
+   "crop": [
+    480,
+    0,
+    1440,
+    1800
+   ],
+   "blur": 5,
+   "tint": 0.28,
+   "wrap": 0.12
+  },
+  "size": [
+   1080,
+   1350
+  ],
+  "place": {
+   "anchor": 747,
+   "x": 540,
+   "scale": 0.66,
+   "bottom": 1747.2
+  },
+  "out": "public/img/look/likha-t-v3-back.webp",
+  "outW": 1080,
+  "quality": 0.8
  }
 ]

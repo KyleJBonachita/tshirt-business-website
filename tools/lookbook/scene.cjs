@@ -124,14 +124,42 @@ function cutout(g, W, H, k) {
   for (let y = 0; y < H * (k.sideTo ?? 0.92); y++) { seed(0, y); seed(W - 1, y); }
   while (stack.length) { const i = stack.pop(), x = i % W, y = (i / W) | 0;
     if (x > 0) seed(x - 1, y); if (x < W - 1) seed(x + 1, y); if (y > 0) seed(x, y - 1); if (y < H - 1) seed(x, y + 1); }
-  const alpha = new Float32Array(W * H);
+  let alpha = new Float32Array(W * H);
   // reachable backdrop gets a soft edge; backdrop colour caught between arm and body is keyed out too
-  for (let i = 0; i < W * H; i++) alpha[i] = bg[i] ? clamp((dist[i] - t0) / (t1 - t0), 0, 1) : clamp((dist[i] - t0 * 0.7) / (t1 * 0.8 - t0 * 0.7), 0, 1);
+  // inside the outline, eye whites and skin highlights stay solid
+  const h0 = k.h0 ?? 9, h1 = k.h1 ?? 22; // inside the outline only near-exact backdrop colour (seen through curls) is keyed
+  for (let i = 0; i < W * H; i++) alpha[i] = bg[i] ? clamp((dist[i] - t0) / (t1 - t0), 0, 1) : clamp((dist[i] - h0) / (h1 - h0), 0, 1);
+  // k.solid: ellipses [cx, cy, rx, ry] that are always the model (a face whose eye whites match the backdrop)
+  for (const [ex, ey, rx, ry] of k.solid || []) for (let y = Math.max(0, ey - ry); y < Math.min(H, ey + ry); y++) for (let x = Math.max(0, ex - rx); x < Math.min(W, ex + rx); x++) if (((x - ex) / rx) ** 2 + ((y - ey) / ry) ** 2 <= 1) alpha[y * W + x] = 1;
+  // choke: pull the edge in by k.choke px (3x3 minimum), so no backdrop halo is left around hair and shoulders
+  for (let n = 0; n < (k.choke || 0); n++) {
+    const e = new Float32Array(W * H);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      let m = 1; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const v = alpha[clamp(y + dy, 0, H - 1) * W + clamp(x + dx, 0, W - 1)]; if (v < m) m = v; }
+      e[y * W + x] = m;
+    }
+    alpha = e;
+  }
   const out = g.getImageData(0, 0, W, H), o = out.data;
   for (let i = 0; i < W * H; i++) {
     const a = alpha[i];
     if (a > 0.03 && a < 0.97) for (let c = 0; c < 3; c++) o[i * 4 + c] = clamp((d[i * 4 + c] - (1 - a) * bgc[i * 3 + c]) / a, 0, 255);
     o[i * 4 + 3] = Math.round(a * 255);
+  }
+  // decontaminate: edge pixels (hair strands) take the colour of the solid model nearby, so no backdrop tint is left
+  const R = k.decon ?? 7;
+  if (R) {
+    const wt = new Float32Array(W * H), cr = new Float32Array(W * H), cg = new Float32Array(W * H), cb = new Float32Array(W * H);
+    for (let i = 0; i < W * H; i++) if (alpha[i] > 0.97) { wt[i] = 1; cr[i] = o[i * 4]; cg[i] = o[i * 4 + 1]; cb[i] = o[i * 4 + 2]; }
+    const bw = blurF(wt, W, H, R), br = blurF(cr, W, H, R), bgr = blurF(cg, W, H, R), bb = blurF(cb, W, H, R);
+    for (let i = 0; i < W * H; i++) {
+      const a = alpha[i];
+      if (a <= 0.01 || a > 0.97 || bw[i] < 0.02) continue;
+      const t = Math.min(1, (1 - a) * 1.6);
+      o[i * 4] = o[i * 4] * (1 - t) + (br[i] / bw[i]) * t;
+      o[i * 4 + 1] = o[i * 4 + 1] * (1 - t) + (bgr[i] / bw[i]) * t;
+      o[i * 4 + 2] = o[i * 4 + 2] * (1 - t) + (bb[i] / bw[i]) * t;
+    }
   }
   g.putImageData(out, 0, 0);
   return alpha;
@@ -150,7 +178,7 @@ async function sceneComp(subject, alpha, SW, SH, job) {
   const bd = bbg.getImageData(0, 0, OW, OH).data;
   // subject placement: photo bottom at place.bottom, model's head-to-bottom height = place.height
   let top = SH; for (let y = 0; y < SH && top === SH; y += 2) for (let x = 0; x < SW; x += 4) if (alpha[y * SW + x] > 0.6) { top = y; break; }
-  const k = job.place.height / (SH - top), dw = SW * k, dh = SH * k;
+  const k = job.place.scale ?? job.place.height / (SH - top), dw = SW * k, dh = SH * k;
   const dx = job.place.x - job.place.anchor * k, dy = job.place.bottom - dh;
   const [P, pg] = canvas(OW, OH); pg.imageSmoothingQuality = "high"; pg.drawImage(subject, dx, dy, dw, dh);
   const pdI = pg.getImageData(0, 0, OW, OH), pd = pdI.data;

@@ -3,17 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BAID™ · Sharpen your craft</title>
-    <meta name="description" content="BAID is Bisaya for “to sharpen.” Black tees with a story on the back, for anyone getting better at what they do. Drop 01 is open for pre-order." />
-    <meta name="theme-color" content="#0b0c0e" />
+    <title>BAID™ · Tees from Siquijor about getting better</title>
+    <meta name="description" content="BAID is Bisaya for “to sharpen.” Black tees with one idea on the back, started on Siquijor, the Island of Fire. Drop 01 is open for pre-order." />
+    <meta name="theme-color" content="#0e4f7a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="BAID™ · Sharpen your craft" />
-    <meta property="og:description" content="Drop 01: five black tees, each with one idea on the back. Shot around Siquijor." />
-    <meta property="og:image" content="/img/look/hero-island-of-fire.webp" />
+    <meta property="og:title" content="BAID™ · Tees from Siquijor about getting better" />
+    <meta property="og:description" content="Drop 01: four black tees, each with one idea on the back." />
+    <meta property="og:image" content="/img/look/baid-t-v1-back.webp" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>document.documentElement.classList.add("js")</script>
   </head>
-  <body class="is-dark">
-    <a class="skip" href="#drop">Skip to Drop 01</a>
+  <body>
+    <a class="skip" href="#tees">Skip to the tees</a>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <symbol id="mark" viewBox="0 0 100 100">
         <g transform="translate(50 50)">
@@ -29,257 +30,236 @@
         </g>
       </symbol>
     </svg>
-    <div class="grain" aria-hidden="true"></div>
 
-    <header class="top" data-top>
-      <div class="top__in">
-        <a class="logo" href="#intro" aria-label="BAID, back to the top">
+    <header class="nav" data-nav>
+      <div class="nav__in">
+        <a class="logo" href="#top" aria-label="BAID, back to the top">
           <svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg>
           <span class="logo__word">BAID<sup>™</sup></span>
         </a>
-        <nav class="top__nav" id="menu" aria-label="Main">
-          <a href="#drop">Drop 01</a>
-          <a href="#prints">The prints</a>
-          <a href="#lookbook">Lookbook</a>
+        <nav class="nav__links" id="menu" aria-label="Main">
+          <a href="#tees">The tees</a>
+          <a href="#about">What is BAID</a>
           <a href="#lines">Lines</a>
-          <a href="#about">About</a>
-          <a class="top__print" href="/print/">BAID Print</a>
+          <a href="#lookbook">Lookbook</a>
+          <a href="/print/">BAID Print</a>
         </nav>
-        <div class="sides" aria-label="Two sides of BAID">
-          <a href="/" aria-current="page">Wear</a>
-          <a href="/print/">Print</a>
-        </div>
-        <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <a class="btn btn--sun btn--sm nav__cta" href="#tees">Shop Drop 01</a>
+        <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
     </header>
 
-    <nav class="gauge" aria-label="How sharp you are: page progress">
-      <span class="gauge__rail"><i class="gauge__fill"></i></span>
-      <a href="#intro" data-gauge="intro"><b>220</b><span>Rough</span></a>
-      <a href="#drop" data-gauge="drop"><b>1000</b><span>Shape</span></a>
-      <a href="#prints" data-gauge="prints"><b>3000</b><span>Hone</span></a>
-      <a href="#lookbook" data-gauge="lookbook"><b>6000</b><span>Refine</span></a>
-      <a href="#about" data-gauge="about"><b>8000</b><span>Polish</span></a>
-    </nav>
-
     <main id="main">
-      <!-- A. Intro: the logo, built one stroke at a time -->
-      <section class="intro" id="intro" aria-label="What BAID means">
-        <div class="intro__stage">
-          <div class="intro__glow" aria-hidden="true"></div>
-          <svg class="intro__mark" viewBox="-12 -12 124 124" aria-hidden="true">
-            <g transform="translate(50 50)">
-              <g transform="rotate(-18)">
-                <rect class="im-stone" x="-46" y="-17" width="92" height="34" rx="15" pathLength="1" />
-                <path class="im-grit" d="M-30,5 H30" pathLength="1" />
+      <!-- Hero: one night-to-day on Siquijor. It plays once; the chips replay a moment. -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="scene" data-scene aria-hidden="true">
+          <div class="scene__sky"></div>
+          <div class="scene__stars" data-stars></div>
+          <div class="scene__moon"><svg><use href="#mark" /></svg></div>
+          <div class="scene__sun"></div>
+          <div class="scene__cloud scene__cloud--a"></div>
+          <div class="scene__cloud scene__cloud--b"></div>
+          <svg class="scene__land" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" data-scene-svg>
+            <defs>
+              <linearGradient id="sea-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sea-a" /><stop offset="1" class="sea-b" /></linearGradient>
+              <pattern id="ripples" width="230" height="64" patternUnits="userSpaceOnUse"><path d="M14 12h26M92 30h34M160 8h22M40 46h30M132 54h24M198 28h18" stroke="#fff" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round" /></pattern>
+              <pattern id="glints" width="64" height="18" patternUnits="userSpaceOnUse"><path d="M6 9h22M38 4h14" stroke="#fff4cf" stroke-width="2.6" stroke-linecap="round" /></pattern>
+            </defs>
+            <!-- Negros across the strait: Cuernos de Negros has two peaks -->
+            <path class="land-far" d="M0 616 L120 602 L230 566 L300 546 L360 512 L402 478 L428 460 L452 482 L478 448 L506 420 L536 456 L586 498 L660 532 L760 560 L880 578 L1000 588 L1120 596 L1260 592 L1380 600 L1500 594 L1600 600 L1600 642 L0 642 Z" />
+            <path class="land-near" d="M1060 624 Q1150 594 1250 600 Q1330 588 1410 604 Q1500 598 1600 612 L1600 642 L1060 642 Z" />
+            <rect class="sea" x="0" y="640" width="1600" height="200" />
+            <rect class="sea-rip" x="0" y="652" width="1600" height="190" />
+            <path class="glitter glitter--sun" d="M1056 642 L1104 642 L1180 840 L980 840 Z" />
+            <path class="glitter glitter--moon" d="M1228 642 L1272 642 L1350 840 L1150 840 Z" />
+          </svg>
+          <svg class="scene__boat" viewBox="0 0 220 120">
+            <path class="boat-sail" d="M104 10 L104 82 L168 82 Z" />
+            <path class="boat-sail2" d="M100 22 L60 82 L100 82 Z" />
+            <path class="boat-mast" d="M102 6 L102 90" />
+            <path class="boat-hull" d="M30 92 Q110 108 196 92 L186 100 Q110 114 40 100 Z" />
+            <path class="boat-arm" d="M44 96 L36 112 M176 96 L184 112 M12 112 L208 112" />
+          </svg>
+          <svg class="scene__shore" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <linearGradient id="sand-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sand-a" /><stop offset="1" class="sand-b" /></linearGradient>
+              <pattern id="speckle" width="90" height="90" patternUnits="userSpaceOnUse"><g fill="#6b4a22" fill-opacity=".35"><circle cx="8" cy="12" r="1.6" /><circle cx="40" cy="30" r="1.2" /><circle cx="70" cy="8" r="1.4" /><circle cx="22" cy="60" r="1.1" /><circle cx="58" cy="72" r="1.7" /><circle cx="84" cy="50" r="1.1" /></g><g fill="#fffaf0" fill-opacity=".6"><circle cx="30" cy="80" r="1.3" /><circle cx="76" cy="30" r="1.1" /><circle cx="50" cy="52" r="1" /></g></pattern>
+            </defs>
+            <path class="shore" d="M0 772 C 300 742, 600 792, 900 772 S 1400 752, 1600 778 L1600 900 L0 900 Z" />
+            <path class="shore-tex" d="M0 772 C 300 742, 600 792, 900 772 S 1400 752, 1600 778 L1600 900 L0 900 Z" />
+            <path class="foam" d="M0 772 C 300 742, 600 792, 900 772 S 1400 752, 1600 778" />
+          </svg>
+          <svg class="scene__palms" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+            <g class="palm palm--l">
+              <path class="trunk" d="M196 900 C 206 800, 188 700, 214 600 C 232 530, 262 470, 300 420" />
+              <path class="trunk-rings" d="M196 900 C 206 800, 188 700, 214 600 C 232 530, 262 470, 300 420" />
+              <g class="fronds" transform="translate(300 420)">
+                <path d="M0 0 C -60 -40 -130 -40 -190 6 C -130 -14 -70 -4 0 0" />
+                <path d="M0 0 C -40 -70 -110 -100 -170 -84 C -104 -70 -50 -40 0 0" />
+                <path d="M0 0 C 20 -80 80 -120 150 -110 C 86 -90 40 -50 0 0" />
+                <path d="M0 0 C 70 -30 150 -10 200 40 C 130 10 70 4 0 0" />
+                <path d="M0 0 C 40 30 70 90 60 150 C 40 90 20 50 0 0" />
+                <path d="M0 0 C -40 30 -90 80 -100 140 C -70 80 -40 40 0 0" />
               </g>
-              <path class="im-trail im-trail--1" d="M-60,-80 L-14,10" />
-              <path class="im-trail im-trail--2" d="M-36,-80 L10,10" />
-              <g class="im-slashes">
-                <path class="im-slash im-slash--1" d="M-9,-42 L6,-42 L-12,42 L-27,42 Z" />
-                <path class="im-slash im-slash--2" d="M14,-42 L29,-42 L11,42 L-4,42 Z" />
+              <circle class="nut" cx="292" cy="432" r="11" /><circle class="nut" cx="312" cy="428" r="10" /><circle class="nut" cx="302" cy="446" r="10" />
+            </g>
+            <g class="palm palm--r">
+              <path class="trunk" d="M1430 900 C 1416 790, 1440 690, 1408 590 C 1388 520, 1352 470, 1312 432" />
+              <path class="trunk-rings" d="M1430 900 C 1416 790, 1440 690, 1408 590 C 1388 520, 1352 470, 1312 432" />
+              <g class="fronds" transform="translate(1312 432)">
+                <path d="M0 0 C 60 -40 130 -40 190 6 C 130 -14 70 -4 0 0" />
+                <path d="M0 0 C 40 -70 110 -100 170 -84 C 104 -70 50 -40 0 0" />
+                <path d="M0 0 C -20 -80 -80 -120 -150 -110 C -86 -90 -40 -50 0 0" />
+                <path d="M0 0 C -70 -30 -150 -10 -200 40 C -130 10 -70 4 0 0" />
+                <path d="M0 0 C -40 30 -70 90 -60 150 C -40 90 -20 50 0 0" />
+                <path d="M0 0 C 40 30 90 80 100 140 C 70 80 40 40 0 0" />
               </g>
-              <g class="im-sparks">
-                <path class="im-spark" d="M36,-34 l9,-9" pathLength="1" />
-                <path class="im-spark" d="M42,-22 l12,-2" pathLength="1" />
-                <path class="im-spark" d="M27,-44 l2,-12" pathLength="1" />
-              </g>
-              <g class="im-bits"></g>
+              <circle class="nut" cx="1320" cy="444" r="11" /><circle class="nut" cx="1300" cy="440" r="10" /><circle class="nut" cx="1310" cy="458" r="10" />
             </g>
           </svg>
-
-          <div class="intro__copy">
-            <article class="intro__step" data-step="0">
-              <p class="kicker">Bisaya · verb</p>
-              <h1 class="intro__word">baid</h1>
-              <p class="intro__text"><span class="mono">/ba·íd/</span> to sharpen. To run a blade over a whetstone, again and again, until it cuts clean.</p>
-            </article>
-            <article class="intro__step" data-step="1">
-              <p class="kicker">The stroke</p>
-              <h2 class="intro__title">One stroke at a time.</h2>
-              <p class="intro__text">Nobody is born sharp. Every pass over the stone takes something rough off: the practice, the mistakes, the second tries.</p>
-            </article>
-            <article class="intro__step" data-step="2">
-              <p class="kicker">The spark</p>
-              <h2 class="intro__title">Then, sparks.</h2>
-              <p class="intro__text">Keep going and one day it clicks. That moment is the three sparks in the logo, and they're always orange.</p>
-            </article>
-            <article class="intro__step" data-step="3">
-              <p class="kicker">The brand</p>
-              <h2 class="intro__brand">BAID<sup>™</sup></h2>
-              <p class="intro__text">Black tees for anyone getting better at what they do. Started between Siquijor and Negros Oriental, made for everyone.</p>
-              <a class="btn btn--spark" href="#drop">See Drop 01</a>
-            </article>
+          <div class="scene__flies" data-flies></div>
+          <!-- The clothesline: Drop 01 hung out to dry -->
+          <div class="line" data-line>
+            <svg class="line__rope" viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M0 8 Q500 74 1000 8" /></svg>
+            <div class="line__tees" data-line-tees></div>
           </div>
+        </div>
 
-          <div class="intro__bar">
-            <ol class="intro__chips" aria-label="Intro steps">
-              <li><button type="button" data-chip="0"><b>1</b><span>baid</span></button></li>
-              <li><button type="button" data-chip="1"><b>2</b><span>The stroke</span></button></li>
-              <li><button type="button" data-chip="2"><b>3</b><span>The spark</span></button></li>
-              <li><button type="button" data-chip="3"><b>4</b><span>BAID</span></button></li>
+        <div class="hero__story wrap">
+          <div class="story" data-story>
+            <div class="story__steps">
+              <article class="story__step is-on" data-step="0">
+                <p class="story__kicker">Siquijor, at night</p>
+                <h1 class="story__title" id="hero-title">An island known for small lights.</h1>
+                <p class="story__text">Siquijor was once called Isla del Fuego, the Island of Fire, for the fireflies in its molave trees. BAID started here, across the strait from Negros.</p>
+              </article>
+              <article class="story__step" data-step="1">
+                <p class="story__kicker">At first light</p>
+                <h2 class="story__title"><em>baid</em> means to sharpen.</h2>
+                <p class="story__text">It's Bisaya for what you do to a bolo before a day of work: one stroke on the whetstone at a time, until it cuts clean.</p>
+              </article>
+              <article class="story__step" data-step="2">
+                <p class="story__kicker">Every morning</p>
+                <h2 class="story__title">Nobody is born sharp.</h2>
+                <p class="story__text">You get better every day you show up. Every BAID tee carries one idea about that on the back, for anyone, anywhere.</p>
+              </article>
+              <article class="story__step" data-step="3">
+                <p class="story__kicker">Drop 01</p>
+                <h2 class="story__title">Four tees, hung out to dry.</h2>
+                <p class="story__text">Black cotton tees, made in small batches. Open for pre-order.</p>
+                <div class="story__actions">
+                  <a class="btn btn--sun" href="#tees">See the tees</a>
+                  <a class="btn btn--ghost" href="#about">What is BAID?</a>
+                </div>
+              </article>
+            </div>
+            <div class="story__bar">
+              <ol class="story__chips" aria-label="The story">
+                <li><button type="button" data-chip="0"><span>Night</span></button></li>
+                <li><button type="button" data-chip="1"><span>First light</span></button></li>
+                <li><button type="button" data-chip="2"><span>Morning</span></button></li>
+                <li><button type="button" data-chip="3"><span>Drop 01</span></button></li>
+              </ol>
+              <button class="story__skip" type="button" data-skip>Skip</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The tees: front and back on the model, like a shop window -->
+      <section class="band band--sand tees" id="tees" aria-labelledby="tees-title">
+        <div class="wrap">
+          <div class="head reveal">
+            <p class="kicker">Drop 01 · open for pre-order</p>
+            <h2 class="h2" id="tees-title">Four tees. One idea on each back.</h2>
+            <p class="lead">Drag the slider on each photo to see the front and the back. Same small BAID logo on the chest, a different story behind you.</p>
+          </div>
+          <div class="tees__grid" id="tee-grid"></div>
+          <p class="note reveal">The photos are mockups made before the first batch: our print files on models from free Pexels videos, set into real places. Real photos come with the first run.</p>
+        </div>
+      </section>
+
+      <!-- What is BAID -->
+      <section class="band band--sea about" id="about" aria-labelledby="about-title">
+        <div class="wrap about__grid">
+          <div class="about__card reveal" aria-label="The word baid">
+            <span class="tape" aria-hidden="true"></span>
+            <p class="about__lang">Bisaya · verb</p>
+            <p class="about__word">baid</p>
+            <p class="about__say">/ba·íd/</p>
+            <p class="about__def">to sharpen; to run a blade over a whetstone until it cuts clean.</p>
+            <p class="about__twin"><b>Tagalog:</b> hasa. Same thing, different island.</p>
+          </div>
+          <div class="about__text">
+            <p class="kicker kicker--light reveal">What is BAID</p>
+            <h2 class="h2 reveal" id="about-title">A brand about getting better at what you do.</h2>
+            <p class="reveal">BAID started between Siquijor and Negros Oriental, where baid is an everyday word. Nobody is born sharp. You get there one stroke at a time: the practice, the mistakes, the second tries. That's what every tee is about.</p>
+            <p class="reveal">It's made for everyone, wherever you're from. The name has a second meaning too. Read it as letters and it's the loop that software gets made in, and the one people grow in:</p>
+            <ol class="acro reveal" aria-label="B A I D">
+              <li><b>B</b>uild</li>
+              <li><b>A</b>utomate</li>
+              <li><b>I</b>terate</li>
+              <li><b>D</b>eploy</li>
             </ol>
-            <a class="intro__skip" href="#drop">Skip intro</a>
+            <div class="mark-parts reveal">
+              <div><svg viewBox="0 0 100 60" aria-hidden="true"><rect x="8" y="16" width="84" height="30" rx="14" transform="rotate(-12 50 31)" /></svg><p><b>The whetstone</b> is baid itself.</p></div>
+              <div><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M38 6 L50 6 L36 54 L24 54 Z M58 6 L70 6 L56 54 L44 54 Z" /></svg><p><b>Two strokes</b>, //, also how code starts a note.</p></div>
+              <div><svg viewBox="0 0 100 60" aria-hidden="true"><path class="sparkp" d="M40 40 l12 -12 M48 50 l18 -2 M30 30 l2 -18" /></svg><p><b>Three sparks</b>, the moment it clicks.</p></div>
+            </div>
           </div>
-          <p class="intro__hint" aria-hidden="true">Scroll to sharpen</p>
         </div>
       </section>
 
-      <!-- B. Drop 01: a campaign index, hover a name to change the photo -->
-      <section class="drop" id="drop" aria-labelledby="drop-title">
-        <div class="drop__bg" id="drop-bg" aria-hidden="true"></div>
-        <div class="drop__in wrap">
-          <div class="drop__head">
-            <p class="kicker">Drop 01 · shot around Siquijor</p>
-            <h2 class="drop__title" id="drop-title">Five tees, one idea on each back.</h2>
-          </div>
-          <ol class="drop__list" id="drop-list"></ol>
-          <p class="drop__cap" id="drop-cap" aria-live="polite"></p>
-        </div>
-      </section>
-
-      <!-- C. Two sides to every tee: flip cards with hang tags -->
-      <section class="shop" id="shop" aria-labelledby="shop-title">
+      <!-- The lines -->
+      <section class="band band--dune lines" id="lines" aria-labelledby="lines-title">
         <div class="wrap">
-          <div class="sec-head">
-            <div>
-              <p class="kicker">The tees</p>
-              <h2 class="h2" id="shop-title">Two sides to every tee.</h2>
-            </div>
-            <p class="sec-head__aside">Same BAID logo on the chest, a different story on the back. Hover a tee, or tap Flip, to turn it over.</p>
+          <div class="head reveal">
+            <p class="kicker">The lines</p>
+            <h2 class="h2" id="lines-title">Pick your craft.</h2>
+            <p class="lead">Each line is a different way to sharpen. The names are Tagalog with a Bisaya twin, because they mean the same thing. Turn a card over to see it.</p>
           </div>
-        </div>
-        <div class="rail" id="rail" tabindex="0" aria-label="Drop 01 tees"></div>
-        <div class="wrap shop__foot">
-          <div class="rail__nav"><button type="button" data-rail="-1" aria-label="Previous tees">←</button><button type="button" data-rail="1" aria-label="Next tees">→</button></div>
-          <p class="note">The tees on the models are mockups made before the first batch. Real photos come with the first run.</p>
-        </div>
-        <div class="wrap buy">
-          <p class="buy__h">Where to buy</p>
-          <ul class="buy__list" id="store-links"></ul>
+          <ul class="lines__grid" id="line-cards"></ul>
+          <p class="lines__note reveal"><b>And the BAID tees</b> are about where the brand comes from. Island of Fire is the first.</p>
         </div>
       </section>
 
-      <!-- D. The prints: each artwork big, with a loupe -->
-      <section class="prints" id="prints" aria-labelledby="prints-title">
-        <div class="prints__pin">
-          <div class="prints__art" id="prints-art">
-            <div class="loupe" id="loupe" aria-hidden="true"></div>
-          </div>
-          <div class="prints__side">
-            <div class="prints__head">
-              <p class="kicker">The prints</p>
-              <h2 class="h2" id="prints-title">Look closer.</h2>
-              <p class="prints__hint">Move over a print to see the detail.</p>
-            </div>
-            <div class="prints__info" id="prints-info"></div>
-            <p class="prints__count" aria-hidden="true"><b id="prints-n">01</b> / <span id="prints-total">05</span></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- E. Lookbook: a film strip -->
-      <section class="film" id="lookbook" aria-labelledby="film-title">
-        <div class="film__pin">
-          <div class="wrap film__head">
-            <p class="kicker">Lookbook</p>
-            <h2 class="h2" id="film-title">Shot around Siquijor.</h2>
-          </div>
-          <div class="film__strip" id="film"></div>
-        </div>
-      </section>
-
-      <!-- F. The lines: split-flap words, Tagalog and Bisaya -->
-      <section class="lines" id="lines" aria-labelledby="lines-title">
+      <!-- Lookbook -->
+      <section class="band band--coconut look" id="lookbook" aria-labelledby="look-title">
         <div class="wrap">
-          <div class="sec-head">
-            <div>
-              <p class="kicker">The lines</p>
-              <h2 class="h2" id="lines-title">Pick your craft.</h2>
-            </div>
-            <p class="sec-head__aside">Each line is a different way to sharpen. The names are Tagalog with a Bisaya twin, because they mean the same thing. Tap a word to flip it.</p>
+          <div class="head head--light reveal">
+            <p class="kicker kicker--light">Lookbook</p>
+            <h2 class="h2" id="look-title">Out in the sun.</h2>
           </div>
-          <ul class="flaps" id="flaps"></ul>
-          <p class="lines__core"><b>And CORE:</b> BAID's own tees, about where the brand comes from. Island of Fire is the first.</p>
+          <div class="polaroids" id="polaroids"></div>
         </div>
       </section>
 
-      <!-- G. Where it came from -->
-      <section class="origin" id="about" aria-labelledby="origin-title">
-        <img class="origin__bg" src="/img/look/siquijor-sunset.webp" width="1200" height="1000" loading="lazy" decoding="async" alt="" />
-        <div class="wrap origin__in">
-          <div class="origin__text">
-            <p class="kicker">Where it came from</p>
-            <h2 class="h2" id="origin-title">Started in Siquijor. Made for everyone.</h2>
-            <p>BAID began in the Visayas, between Siquijor and Negros Oriental, where baid is an everyday word: it's what you do to a bolo before a day of work. The brand is from there. The idea is for anyone, wherever you're from and whatever language you grew up with.</p>
-            <p>The name has a second meaning too. Read it as letters and it's the loop that software gets made in, and the one people grow in:</p>
+      <!-- BAID Print -->
+      <section class="band band--sunset printband" aria-labelledby="print-title">
+        <div class="wrap printband__in">
+          <div class="reveal">
+            <p class="kicker kicker--light">The other side</p>
+            <h2 class="h2" id="print-title">Got your own design? BAID Print.</h2>
+            <p>Custom shirts from 1 piece, for barkada, family, reunions, events and teams. Shipped anywhere in the Philippines.</p>
           </div>
-          <ol class="acro" aria-label="B A I D">
-            <li><b>B</b><span>uild</span></li>
-            <li><b>A</b><span>utomate</span></li>
-            <li><b>I</b><span>terate</span></li>
-            <li><b>D</b><span>eploy</span></li>
-          </ol>
-        </div>
-        <p class="origin__cap">Sunset in Siquijor</p>
-      </section>
-
-      <!-- H. The other side of the coin -->
-      <section class="flipside wrap" aria-labelledby="flip-title">
-        <a class="coin" id="coin" href="/print/" aria-label="Flip the coin to BAID Print">
-          <span class="coin__body">
-            <span class="coin__face coin__face--wear"><svg aria-hidden="true"><use href="#mark" /></svg><small>Wear</small></span>
-            <span class="coin__face coin__face--print"><svg aria-hidden="true"><use href="#mark" /></svg><small>Print</small></span>
-          </span>
-        </a>
-        <div class="flipside__text">
-          <p class="kicker">The other side</p>
-          <h2 class="h2" id="flip-title">BAID Print</h2>
-          <p>Your own design on a shirt, from 1 piece. For barkada, family, reunions, events and teams, shipped anywhere in the Philippines.</p>
-          <a class="btn btn--line" href="/print/" data-flip-link>Flip to BAID Print</a>
+          <a class="btn btn--night reveal" href="/print/">Go to BAID Print</a>
         </div>
       </section>
     </main>
 
-    <dialog class="pd" id="pd" aria-labelledby="pd-title">
-      <div class="pd__in">
-        <div class="pd__gallery">
-          <img class="pd__img" id="pd-img" alt="" width="1080" height="1350" />
-          <div class="pd__thumbs" id="pd-thumbs" role="group" aria-label="Photos"></div>
-        </div>
-        <div class="pd__info">
-          <p class="kicker" id="pd-code"></p>
-          <h2 class="pd__title" id="pd-title"></h2>
-          <p class="pd__price"><b id="pd-price"></b> <span id="pd-status"></span></p>
-          <fieldset class="pd__sizes">
-            <legend>Size</legend>
-            <div id="pd-sizes"></div>
-          </fieldset>
-          <div class="pd__buy" id="pd-buy"></div>
-          <h3 class="pd__h">The story</h3>
-          <p class="pd__story" id="pd-story"></p>
-          <dl class="pd__details" id="pd-details"></dl>
-          <details class="pd__guide">
-            <summary>Size guide (inches, measured flat)</summary>
-            <table class="table" id="pd-size-table"></table>
-          </details>
-        </div>
-        <button class="pd__close" type="button" id="pd-close" aria-label="Close">Close</button>
-      </div>
-    </dialog>
-
-    <footer class="foot">
-      <div class="foot__big" id="foot-big" aria-hidden="true">BAID</div>
+    <footer class="band band--night foot">
+      <div class="foot__flies" data-flies aria-hidden="true"></div>
       <div class="wrap foot__grid">
         <div class="foot__brand">
-          <a class="logo" href="#intro" aria-label="BAID, back to the top"><svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg><span class="logo__word">BAID<sup>™</sup></span></a>
+          <a class="logo" href="#top" aria-label="BAID, back to the top"><svg class="logo__mark" aria-hidden="true"><use href="#mark" /></svg><span class="logo__word">BAID<sup>™</sup></span></a>
           <p>Sharpen your craft. Amping!</p>
         </div>
-        <nav aria-label="Wear"><p class="foot__h">Wear</p><a href="#drop">Drop 01</a><a href="#prints">The prints</a><a href="#lookbook">Lookbook</a><a href="#lines">The lines</a></nav>
-        <nav aria-label="Print"><p class="foot__h">Print</p><a href="/print/">BAID Print</a><a href="/print/#prices">Prices</a><a href="/print/#preview">Preview your shirt</a></nav>
+        <nav aria-label="Shop"><p class="foot__h">Shop</p><a href="#tees">Drop 01</a><a href="#lines">The lines</a><a href="#lookbook">Lookbook</a></nav>
+        <nav aria-label="BAID Print"><p class="foot__h">BAID Print</p><a href="/print/">Custom shirts</a><a href="/print/#prices">Prices</a><a href="/print/#preview">Preview your shirt</a></nav>
+        <div class="foot__buy"><p class="foot__h">Where to buy</p><ul id="store-links"></ul></div>
         <div id="foot-follow"><p class="foot__h">Follow</p></div>
       </div>
-      <div class="wrap foot__base"><span>© 2026 BAID™</span><span>Photos: Pexels. The tees on the models are mockups.</span></div>
+      <div class="wrap foot__base"><span>© 2026 BAID™ · Siquijor, Philippines</span><span>Photos and videos: Pexels. The tees on the models are mockups.</span></div>
     </footer>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script type="module" src="/src/home.js"></script>

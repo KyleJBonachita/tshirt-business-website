@@ -1,63 +1,100 @@
-# BAID: tees about sharpening your craft
+# BAID: tees from Siquijor about getting better
 
 **Live site:** https://tinta-tela.siquijor.workers.dev
 
-![The BAID intro: the word "baid" with its Bisaya meaning next to the whetstone from the logo, with step chips and a Skip intro button](docs/preview.jpg)
+![BAID home page: an illustrated Siquijor beach by day, with the four Drop 01 tees pegged on a clothesline between two coconut palms and a paper card reading "Four tees, hung out to dry."](docs/preview.jpg)
 
-**BAID** is Bisaya for *to sharpen*. It's a new clothing brand that makes black tees with one idea printed on the back, for anyone getting better at what they do. It started between Siquijor and Negros Oriental and is made for everyone. This is its website. It has two sides: **BAID Wear**, the brand's own tees, and **BAID Print**, custom shirts from 1 piece.
+**BAID** is Bisaya for *to sharpen*. It's a new clothing brand that makes black tees with one idea printed on the back, for anyone getting better at what they do. It started on Siquijor, across the strait from Negros Oriental, and it's made for everyone. This is its website, plus **BAID Print**, its custom-shirt side (from 1 piece).
 
 ## The brief
 
-- Make the tees the star, with the story behind every design, models in real Siquijor places, sizes, price and pre-order.
+- Warm, playful and illustrated, with real textures and a sense of story, in the spirit of the RLD Resort site.
+- Make the tees the star, the way MASID's merch page does: the actual tee on a model, front and back, with the price, sizes and where to buy.
+- New model photos in Siquijor or other natural settings.
 - Explain what BAID is, where it came from and why it's called that, along with its lines: LIKHA, SURI and LUTAS.
-- Feel crafted and specific to this brand, not like a template.
-- Keep it smooth on an everyday laptop and phone.
 
-## The experience
+## What's on the site
 
-1. **The intro builds the logo.** As you scroll, the BAID mark is built one piece at a time while the words explain it: the whetstone (*baid*, to sharpen), two strokes cutting across it ("one stroke at a time"), then the three orange sparks ("then, sparks"), and finally the name. It's pinned for three screens, with step chips and a Skip intro button.
-2. **Drop 01 as a campaign index.** The five tee names sit in a list; hovering one swaps the full-screen photo to that tee on a model at a Siquijor spot.
-3. **Two sides to every tee.** Flip cards show the back of each tee and turn over to the front. Paper hang tags show the code and price.
-4. **The prints, up close.** A pinned gallery shows each print file at full size with its story. A loupe follows the mouse so you can see the halftones and line work.
-5. **Lookbook.** The model photos run sideways as a film strip, with edge numbers and the place each one was set.
-6. **The lines.** A split-flap board flips each line name between Tagalog and Bisaya: LIKHA↔HIMO, SURI↔SUSI and LUTAS↔SULBAD.
-7. **Where it came from.** A Siquijor sunset sits behind the origin story, and the name unfolds into Build · Automate · Iterate · Deploy.
-8. **The other side of the coin.** A spinning BAID coin flips over and takes you to BAID Print, a light page with prices, a quick-quote calculator, a shirt preview tool, how to order and an FAQ.
+1. **A night-to-day hero.** An illustrated Siquijor plays out one night to the next day in four moments, with step chips to replay one and a Skip button:
+   - **Night:** fireflies and a moon carrying the BAID mark. "An island known for small lights."
+   - **First light:** the sun comes up over Cuernos de Negros. "*baid* means to sharpen."
+   - **Morning:** a bangka goes out. "Nobody is born sharp."
+   - **Drop 01:** the four tees drop onto a clothesline between the coconut palms.
+2. **The tees, front and back.** Each tee gets a shop card with:
+   - a drag slider between the model's front (small BAID logo on the chest) and back (the full print), like a before/after photo
+   - the status, price, sizes and where to buy, with pre-order by email
+   - the idea behind the design, and a size table
+3. **What is BAID.**
+   - An index card for the word *baid*, with its Tagalog twin *hasa*.
+   - The origin story.
+   - The name read as letters: Build · Automate · Iterate · Deploy.
+   - What the three parts of the logo mean.
+4. **The lines.** Flip cards turn each Tagalog line name over to its Bisaya twin: LIKHA → HIMO, SURI → SUSI, LUTAS → SULBAD.
+5. **Lookbook.** Polaroids of every tee, front and back, each captioned with where it was set.
+6. **BAID Print.** Custom shirts from 1 piece:
+   - prices and a quick-quote calculator
+   - a shirt preview tool with Bisaya and Tagalog phrases
+   - how to order, and an FAQ
 
-A grit gauge on the side (220 rough to 8000 polish) tracks how far down the page you are. The film grain fades as you go, so the page itself gets sharper. Clicks throw a few orange sparks.
+## Drop 01
+
+| Tee | The idea on the back |
+| --- | --- |
+| BAID T-V1 · Island of Fire | Siquijor's old name, Isla del Fuego, from the fireflies in its molave trees |
+| LIKHA T-V1 · Create the Best Version of You | A tree's rings as a life: day one, the hard years, what broke you, the year you almost quit, today |
+| LIKHA T-V2 · You Are Your Greatest Likha | Someone carving themselves out of the stone they sit on |
+| LIKHA T-V3 · Make It First. Fix It Later. | Half a builder's drawing, half a bangka already at sea; the LIKHA oath *himo-a una, ayoha unya* |
 
 ## Screenshots
 
 | | |
 | --- | --- |
-| ![Intro step three: the two strokes and orange sparks with the line "Then, sparks."](docs/intro-spark.jpg) | ![Drop 01 index over a full-screen photo of a model by a beach hut in Siquijor](docs/drop.jpg) |
-| ![Flip cards with hang tags: the backs of three tees, one turned to its front](docs/tees.jpg) | ![The prints gallery: the tree-ring artwork at full size with its story](docs/prints.jpg) |
-| ![Lookbook film strip of models at a Siquijor beach, a beach hut and Cambugahay Falls](docs/film.jpg) | ![Split-flap board flipping the line names between Tagalog and Bisaya](docs/lines.jpg) |
-| ![Origin over a Siquijor sunset, with Build, Automate, Iterate, Deploy](docs/origin.jpg) | ![BAID Print: custom shirts from 1 piece](docs/print.jpg) |
+| ![The hero at night: a dark sea, Cuernos de Negros, fireflies around the palms and the moon with the BAID mark](docs/hero-night.jpg) | ![The hero at first light: the sun rising behind Negros and a bangka setting out](docs/hero-dawn.jpg) |
+| ![Tee cards with front/back sliders, price, sizes and where to buy](docs/tees.jpg) | ![What is BAID: the word card, origin, B·A·I·D and the three parts of the logo](docs/about.jpg) |
+| ![Line cards: LIKHA flipped to HIMO, SURI and LUTAS](docs/lines.jpg) | ![Lookbook polaroids of the tees on a green band](docs/lookbook.jpg) |
 
-![Mobile: the intro, the Drop 01 index and a product view](docs/mobile.jpg)
+![BAID Print: custom shirts from 1 piece](docs/print.jpg)
+
+![Mobile: the hero at night, the tees on the clothesline, and a tee card](docs/mobile.jpg)
 
 ## How the photos were made
 
-The first batch hadn't been printed yet, so the model photos are composites built from free Pexels photos:
+The first batch hadn't been printed yet, so the model photos are composites:
 
-- **Models.** Studio shots of two models in plain black tees, from behind.
-- **Prints.** Each print file was placed on the centre of the back, 3.5 in below the collar and 11 in wide, and bent to follow the fabric's folds and light.
-- **Places.** The models were cut out and set into real Siquijor photos: a beach facing Negros, a palm-swing beach, a beach hut and Cambugahay Falls. Each scene has lens blur behind the model, matched colour, light wrap and grain.
+1. **Same model, front and back.** Each model comes from a free Pexels turntable video of someone in a plain black tee. Front and back are two frames of one turn, so the pose, light and framing match, which is what the slider needs.
+2. **Prints to spec.** The real print files go where the print spec puts them, bent to follow the folds and light:
+   - the logo on the left chest, 3 in below the collar
+   - the back print 11 in wide, 3.5 in below the collar
+3. **Real places.** The models were cut out (hair edges cleaned, faces protected) and set into Pexels photos:
+   - a Siquijor beach facing Negros
+   - old trees on a Visayas beach
+   - a rocky Philippine coast
+   - a bangka under coconut palms
+
+   Each scene has lens blur, matched colour and grain.
 
 The site labels them as mockups. Real photos of the first batch will replace them.
 
 ## Design and build notes
 
-- **One brand system.** The site uses the same inks and type as the tees: cream and spark orange on black, Unbounded (the logo face) for display and Geist Mono for labels.
-- **Motion with a job.** GSAP ScrollTrigger pins the intro, the print gallery and the film strip, and Lenis smooths the scroll. Everything else uses CSS transitions and the Web Animations API.
-- **Light enough.** The first screen loads about 150 KB on desktop and 270 KB on phones. Photos load as you approach them. In Chromium testing, scrolling stayed at a steady 60 fps with no long tasks.
-- **Accessible.** Keyboard support, focus states and alt text throughout, a native dialog for product details, and a reduced-motion mode that shows the whole story without pinning or animation.
+- **Hand-built illustration.**
+  - The hero is layered SVG (Negros, sea, shore, palms, a bangka) under CSS sky, sun, moon, clouds and fireflies.
+  - One GSAP timeline moves every colour through the day by tweening CSS variables.
+  - The scene is drawn in its own coordinate space, so the sun, horizon and clothesline line up on any screen.
+- **Textures, not effects.**
+  - Paper grain, sand speckles and water ripples are painted once on canvas and used as CSS backgrounds.
+  - Bands meet along wave-shaped edges.
+- **Type.** Bricolage Grotesque for headings and Figtree for text, with Unbounded (the logo face) for the BAID wordmark and the line names.
+- **Smooth.** In Chromium testing the hero animation and scrolling both held a steady 60 fps, with no long tasks while scrolling. The first visit loads about 840 KB on desktop and 710 KB on phones, mostly the tee photos.
+- **Accessible.**
+  - The front/back slider is a real range input, so it works with a keyboard.
+  - Buttons jump straight to Front or Back.
+  - Reduced-motion mode shows the finished day scene without animation.
 
 ## Tech
 
-Vite (two pages), vanilla JavaScript, hand-written CSS, SVG, GSAP ScrollTrigger and Lenis, Canvas 2D for the preview tool, a static build on Cloudflare Workers, and unit tests (node:test) for the quote calculator. Photos are from Pexels.
+Vite (two pages), vanilla JavaScript, hand-written CSS, inline SVG, Canvas 2D, GSAP and Lenis, a static build on Cloudflare Workers, and unit tests (node:test) for the quote calculator. Photos and videos are from Pexels.
 
 ## Status
 
-Drop 01 is open for pre-order. LIKHA T-V4 is still being designed and is marked "Coming soon". Prices, store links and contact details are placeholders until the shops open.
+Drop 01 is open for pre-order. Prices, store links and contact details are placeholders until the shops open.

@@ -17,7 +17,7 @@ const INKS = [
   ["#ffffff", "White"], ["#111111", "Black"], ["#ffd23f", "Sun yellow"], ["#e6007e", "Magenta"],
   ["#0fb3e4", "Cyan"], ["#ff6b2c", "Sunset orange"], ["#33e1b0", "Lagoon green"],
 ];
-const FONT = { display: ["800", "'Unbounded Variable'"], sans: ["800", "-apple-system, 'Segoe UI', Roboto, Arial, sans-serif"], mono: ["700", "'Geist Mono Variable', monospace"] };
+const FONT = { display: ["800", "'Unbounded Variable'"], sans: ["800", "-apple-system, 'Segoe UI', Roboto, Arial, sans-serif"], mono: ["700", "ui-monospace, Consolas, monospace"] };
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
 export function initTool() {
@@ -273,7 +273,7 @@ export function initTool() {
     started = true;
     textInput.value = PHRASES[2].bisaya;
     setText(textInput.value);
-    Promise.all([document.fonts.load("800 40px 'Unbounded Variable'"), document.fonts.load("700 40px 'Geist Mono Variable'")]).finally(ensure);
+    Promise.all([document.fonts.load("800 40px 'Unbounded Variable'"), document.fonts.load("800 40px 'Bricolage Grotesque Variable'")]).finally(ensure);
   };
   new IntersectionObserver((entries, io) => {
     if (entries.some((e) => e.isIntersecting)) {

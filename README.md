@@ -1,6 +1,6 @@
 # BAID: tees from Siquijor about getting better
 
-**Live site:** https://tinta-tela.siquijor.workers.dev
+**Live site:** https://baidph.siquijor.workers.dev
 
 ![BAID home page: an illustrated Siquijor beach by day, with the four Drop 01 tees pegged on a clothesline between two coconut palms and a paper card reading "Four tees, hung out to dry."](docs/preview.jpg)
 

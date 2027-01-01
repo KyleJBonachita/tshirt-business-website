@@ -4,14 +4,13 @@
 
 ![BAID home page: an illustrated Siquijor beach by day, with the four Drop 01 tees pegged on a clothesline between two coconut palms and a paper card reading "Four tees, hung out to dry."](docs/preview.jpg)
 
-**BAID** is Bisaya for *to sharpen*. It's a new clothing brand that makes black tees with one idea printed on the back, for anyone getting better at what they do. It started on Siquijor, across the strait from Negros Oriental, and it's made for everyone. This is its website, plus **BAID Print**, its custom-shirt side (from 1 piece).
+**BAID** is Bisaya for *to sharpen*. It's the clothing brand I'm starting: black tees with one idea printed on the back, for anyone getting better at what they do. It started on Siquijor, across the strait from Negros Oriental, and it's made for everyone. This is its website, plus **BAID Print**, its custom-shirt side (from 1 piece).
 
-## The brief
+## Why I made it
 
-- Warm, playful and illustrated, with real textures and a sense of story, in the spirit of the RLD Resort site.
-- Make the tees the star, the way MASID's merch page does: the actual tee on a model, front and back, with the price, sizes and where to buy.
-- New model photos in Siquijor or other natural settings.
-- Explain what BAID is, where it came from and why it's called that, along with its lines: LIKHA, SURI and LUTAS.
+*Baid* is Bisaya for "to sharpen". Nobody is born sharp: you get there by making things, breaking them and trying again, and I wanted something I could wear that says that. Read as letters, it's also Build · Automate · Iterate · Deploy, which is how I work.
+
+I didn't want a shop template that looks like every other clothing store. I wanted the site to feel like Siquijor: warm, illustrated and full of texture, with a story behind every tee. The tees still had to be the star, shown on a model front and back with the price, sizes and where to buy. And the site had to explain what BAID is, where it came from and what its lines mean: LIKHA, SURI and LUTAS.
 
 ## What's on the site
 
@@ -59,13 +58,13 @@
 
 ## How the photos were made
 
-The first batch hadn't been printed yet, so the model photos are composites:
+The first batch isn't printed yet, so I made the model photos as composites:
 
 1. **Same model, front and back.** Each model comes from a free Pexels turntable video of someone in a plain black tee. Front and back are two frames of one turn, so the pose, light and framing match, which is what the slider needs.
 2. **Prints to spec.** The real print files go where the print spec puts them, bent to follow the folds and light:
    - the logo on the left chest, 3 in below the collar
    - the back print 11 in wide, 3.5 in below the collar
-3. **Real places.** The models were cut out (hair edges cleaned, faces protected) and set into Pexels photos:
+3. **Real places.** I cut the models out (hair edges cleaned, faces protected) and set them into Pexels photos:
    - a Siquijor beach facing Negros
    - old trees on a Visayas beach
    - a rocky Philippine coast
